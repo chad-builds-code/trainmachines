@@ -144,7 +144,7 @@ ${many ? `<section class="openings" id="openings"><h2>${g.list.length} openings<
 ${alerts(g.cat, languagesIn(g.title)[0])}${like.length ? `<section class="board like"><h2>Similar jobs</h2><section class="cat ${g.cat} bare"><ul>${like.map(row).join('')}</ul></section></section>` : ''}`, script: '<script src="/board.js" defer></script>' }));
 }
 await put('/employers/', page({ title: 'Add your jobs | Train Machines', path: '/employers/', cls: 'sub', desc: 'Get your robot operator, data labeling and AI training roles listed on Train Machines.',
-  body: `<header class="band label ask"><div><h1>Add your jobs</h1><p>Listing is free. Send us your careers page and we’ll check it every day, so new roles appear and filled ones drop off without you doing anything.</p></div>
+  body: `<header class="band label ask"><div><h1>Add your jobs</h1><p>Send us your careers page and we’ll check it every day, so new roles appear and filled ones drop off without you doing anything.</p></div>
 <form class="card" ${formTo('Employer: add our jobs', '/thanks/employers/')}
 <label>Careers page or job link<input name="careers_page" required inputmode="url" autocapitalize="none" autocomplete="url" maxlength="300" placeholder="yourcompany.com/careers"></label>
 <label>Work email<input type="email" name="email" required autocomplete="email" maxlength="200" placeholder="you@yourcompany.com"></label>
