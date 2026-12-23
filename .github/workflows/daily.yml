@@ -42,3 +42,6 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Tell search engines
+        run: sleep 20 && node scripts/indexnow.mjs
+        continue-on-error: true
