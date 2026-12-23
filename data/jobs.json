@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T01:43:38.726Z",
+ "checked": "2026-12-23T01:53:41.419Z",
  "jobs": [
   {
    "feed": "ashby/handshake",
@@ -16,6 +16,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-23"
@@ -35,6 +36,12 @@
    "work": "",
    "employment": "",
    "pay": "$270k–$365k a year",
+   "rate": {
+    "lo": 270000,
+    "hi": 365000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 129.80769230769232,
    "facts": [],
    "firstSeen": "2026-12-22"
@@ -53,6 +60,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-12-22"
@@ -71,6 +84,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$160k–$180k a year",
+   "rate": {
+    "lo": 160000,
+    "hi": 180000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 76.92307692307692,
    "facts": [],
    "firstSeen": "2026-12-22"
@@ -89,6 +108,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-21"
@@ -107,6 +127,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-21"
@@ -131,6 +152,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -154,6 +176,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-18"
@@ -173,6 +196,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-18"
@@ -191,6 +215,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -214,6 +239,13 @@
    "work": "",
    "employment": "",
    "pay": "Up to $30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": "Up to "
+   },
    "payLow": 30,
    "facts": [
     [
@@ -239,6 +271,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-18"
@@ -257,6 +290,7 @@
    "work": "On-site",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -294,6 +328,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -317,6 +352,12 @@
    "work": "On-site",
    "employment": "",
    "pay": "$60–$75 an hour",
+   "rate": {
+    "lo": 60,
+    "hi": 75,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 60,
    "facts": [],
    "firstSeen": "2026-12-17"
@@ -349,6 +390,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -372,6 +414,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$160k–$500k a year",
+   "rate": {
+    "lo": 160000,
+    "hi": 500000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 76.92307692307692,
    "facts": [],
    "firstSeen": "2026-12-16"
@@ -391,6 +439,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-16"
@@ -410,6 +459,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-16"
@@ -429,6 +479,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-16"
@@ -448,6 +499,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-15"
@@ -470,6 +522,7 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -493,6 +546,13 @@
    "work": "",
    "employment": "",
    "pay": "Up to $30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": "Up to "
+   },
    "payLow": 30,
    "facts": [
     [
@@ -516,6 +576,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -539,6 +600,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$320k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 320000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-12-14"
@@ -558,6 +625,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$220k–$250k a year",
+   "rate": {
+    "lo": 220000,
+    "hi": 250000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 105.76923076923077,
    "facts": [],
    "firstSeen": "2026-12-12"
@@ -576,6 +649,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-11"
@@ -594,6 +668,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -617,6 +692,13 @@
    "work": "",
    "employment": "",
    "pay": "Up to $30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": "Up to "
+   },
    "payLow": 30,
    "facts": [
     [
@@ -641,6 +723,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$220k–$250k a year",
+   "rate": {
+    "lo": 220000,
+    "hi": 250000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 105.76923076923077,
    "facts": [],
    "firstSeen": "2026-12-11"
@@ -659,6 +747,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -690,6 +779,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$220k–$350k a year",
+   "rate": {
+    "lo": 220000,
+    "hi": 350000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 105.76923076923077,
    "facts": [],
    "firstSeen": "2026-12-10"
@@ -722,6 +817,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -759,6 +855,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -796,6 +893,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -833,6 +931,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -870,6 +969,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -907,6 +1007,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -944,6 +1045,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -981,6 +1083,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1045,6 +1148,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$135k–$150k a year",
+   "rate": {
+    "lo": 135000,
+    "hi": 150000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 64.90384615384616,
    "facts": [],
    "firstSeen": "2026-12-04"
@@ -1063,6 +1172,12 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "$34–$40 an hour",
+   "rate": {
+    "lo": 34,
+    "hi": 40,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 34,
    "facts": [
     [
@@ -1091,6 +1206,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-03"
@@ -1107,6 +1223,7 @@
    "work": "On-site",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1131,6 +1248,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-30"
@@ -1149,6 +1267,7 @@
    "work": "On-site",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-30"
@@ -1167,6 +1286,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-26"
@@ -1185,6 +1305,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-26"
@@ -1203,6 +1324,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-26"
@@ -1221,6 +1343,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-26"
@@ -1239,6 +1362,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-26"
@@ -1257,6 +1381,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-26"
@@ -1275,6 +1400,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-24"
@@ -1293,6 +1419,7 @@
    "work": "Remote",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1311,6 +1438,12 @@
    "work": "Remote",
    "employment": "",
    "pay": "$150k–$170k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 170000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1329,6 +1462,12 @@
    "work": "Remote",
    "employment": "",
    "pay": "$150k–$170k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 170000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1347,6 +1486,7 @@
    "work": "Remote",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1365,6 +1505,7 @@
    "work": "Remote",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1383,6 +1524,12 @@
    "work": "Remote",
    "employment": "",
    "pay": "$150k–$170k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 170000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1401,6 +1548,12 @@
    "work": "Remote",
    "employment": "",
    "pay": "$150k–$170k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 170000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1419,6 +1572,12 @@
    "work": "Remote",
    "employment": "",
    "pay": "$150k–$170k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 170000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-11-23"
@@ -1585,6 +1744,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$175k–$260k a year",
+   "rate": {
+    "lo": 175000,
+    "hi": 260000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 84.13461538461539,
    "facts": [],
    "firstSeen": "2026-11-21"
@@ -1603,6 +1768,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$250k–$400k a year",
+   "rate": {
+    "lo": 250000,
+    "hi": 400000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 120.1923076923077,
    "facts": [],
    "firstSeen": "2026-11-19"
@@ -1621,6 +1792,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1644,6 +1816,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$145k–$175k a year",
+   "rate": {
+    "lo": 145000,
+    "hi": 175000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 69.71153846153847,
    "facts": [
     [
@@ -1667,6 +1845,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$120k–$200k a year",
+   "rate": {
+    "lo": 120000,
+    "hi": 200000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 57.69230769230769,
    "facts": [],
    "firstSeen": "2026-11-16"
@@ -1685,6 +1869,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1712,6 +1897,13 @@
    "work": "",
    "employment": "",
    "pay": "From $35 an hour",
+   "rate": {
+    "lo": 35,
+    "hi": 35,
+    "per": "hour",
+    "cur": "$",
+    "pre": "From "
+   },
    "payLow": 35,
    "facts": [],
    "firstSeen": "2026-11-13"
@@ -1730,6 +1922,13 @@
    "work": "",
    "employment": "",
    "pay": "From $32 an hour",
+   "rate": {
+    "lo": 32,
+    "hi": 32,
+    "per": "hour",
+    "cur": "$",
+    "pre": "From "
+   },
    "payLow": 32,
    "facts": [],
    "firstSeen": "2026-11-13"
@@ -1749,6 +1948,12 @@
    "work": "",
    "employment": "",
    "pay": "$290k–$365k a year",
+   "rate": {
+    "lo": 290000,
+    "hi": 365000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 139.42307692307693,
    "facts": [],
    "firstSeen": "2026-11-12"
@@ -1773,6 +1978,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1796,6 +2002,7 @@
    "work": "Remote",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-10"
@@ -1828,6 +2035,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1865,6 +2073,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1902,6 +2111,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1939,6 +2149,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -1976,6 +2187,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2013,6 +2225,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2036,6 +2249,13 @@
    "work": "",
    "employment": "",
    "pay": "$35 an hour",
+   "rate": {
+    "lo": 35,
+    "hi": 35,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 35,
    "facts": [],
    "firstSeen": "2026-11-05"
@@ -2054,6 +2274,12 @@
    "work": "",
    "employment": "",
    "pay": "$40–$45 an hour",
+   "rate": {
+    "lo": 40,
+    "hi": 45,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 40,
    "facts": [],
    "firstSeen": "2026-11-05"
@@ -2072,6 +2298,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-11-05"
@@ -2091,6 +2318,12 @@
    "work": "",
    "employment": "",
    "pay": "$134k–$168k a year",
+   "rate": {
+    "lo": 134400,
+    "hi": 168000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 64.61538461538461,
    "facts": [],
    "firstSeen": "2026-11-04"
@@ -2113,6 +2346,7 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2136,6 +2370,13 @@
    "work": "",
    "employment": "",
    "pay": "$35 an hour",
+   "rate": {
+    "lo": 35,
+    "hi": 35,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 35,
    "facts": [],
    "firstSeen": "2026-10-29"
@@ -2155,6 +2396,12 @@
    "work": "",
    "employment": "",
    "pay": "$150k–$230k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 230000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-10-29"
@@ -2173,6 +2420,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-10-28"
@@ -2191,6 +2439,12 @@
    "work": "",
    "employment": "",
    "pay": "$170k–$230k a year",
+   "rate": {
+    "lo": 170000,
+    "hi": 230000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 81.73076923076923,
    "facts": [],
    "firstSeen": "2026-10-28"
@@ -2223,6 +2477,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2258,6 +2513,7 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2281,6 +2537,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$175k–$215k a year",
+   "rate": {
+    "lo": 175000,
+    "hi": 215000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 84.13461538461539,
    "facts": [
     [
@@ -2304,6 +2566,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-10-23"
@@ -2336,6 +2599,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2359,6 +2623,12 @@
    "work": "Hybrid",
    "employment": "Full-time",
    "pay": "$290k–$340k a year",
+   "rate": {
+    "lo": 290000,
+    "hi": 340000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 139.42307692307693,
    "facts": [],
    "firstSeen": "2026-10-22"
@@ -2391,6 +2661,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2428,6 +2699,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2465,6 +2737,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2502,6 +2775,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2539,6 +2813,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2576,6 +2851,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2599,6 +2875,7 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2636,6 +2913,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2673,6 +2951,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2767,6 +3046,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2790,6 +3070,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2813,6 +3094,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2836,6 +3118,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2859,6 +3142,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-10-05"
@@ -2877,6 +3161,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-10-04"
@@ -2909,6 +3194,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2946,6 +3232,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -2983,6 +3270,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3020,6 +3308,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3057,6 +3346,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3094,6 +3384,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3131,6 +3422,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3168,6 +3460,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3205,6 +3498,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3242,6 +3536,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3279,6 +3574,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3316,6 +3612,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3353,6 +3650,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3390,6 +3688,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3427,6 +3726,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3464,6 +3764,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3501,6 +3802,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3538,6 +3840,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3575,6 +3878,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3612,6 +3916,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3649,6 +3954,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3686,6 +3992,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3723,6 +4030,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3760,6 +4068,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3797,6 +4106,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3834,6 +4144,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3871,6 +4182,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3908,6 +4220,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3945,6 +4258,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -3982,6 +4296,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4019,6 +4334,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4056,6 +4372,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4079,6 +4396,7 @@
    "work": "On-site",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4105,6 +4423,12 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "$100k–$230k a year",
+   "rate": {
+    "lo": 100000,
+    "hi": 230000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 48.07692307692308,
    "facts": [],
    "firstSeen": "2026-09-28"
@@ -4123,6 +4447,13 @@
    "work": "Remote",
    "employment": "",
    "pay": "From $18 an hour",
+   "rate": {
+    "lo": 18,
+    "hi": 18,
+    "per": "hour",
+    "cur": "$",
+    "pre": "From "
+   },
    "payLow": 18,
    "facts": [
     [
@@ -4146,6 +4477,12 @@
    "work": "",
    "employment": "",
    "pay": "$250k–$400k a year",
+   "rate": {
+    "lo": 250000,
+    "hi": 400000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 120.1923076923077,
    "facts": [],
    "firstSeen": "2026-09-24"
@@ -4164,6 +4501,12 @@
    "work": "",
    "employment": "",
    "pay": "$250k–$350k a year",
+   "rate": {
+    "lo": 250000,
+    "hi": 350000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 120.1923076923077,
    "facts": [],
    "firstSeen": "2026-09-24"
@@ -4182,6 +4525,12 @@
    "work": "On-site",
    "employment": "Temporary",
    "pay": "$24–$25 an hour",
+   "rate": {
+    "lo": 24,
+    "hi": 25,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 24,
    "facts": [
     [
@@ -4205,6 +4554,13 @@
    "work": "On-site",
    "employment": "Temporary",
    "pay": "$30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 30,
    "facts": [
     [
@@ -4228,6 +4584,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$125k–$230k a year",
+   "rate": {
+    "lo": 125000,
+    "hi": 230000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 60.09615384615385,
    "facts": [],
    "firstSeen": "2026-09-21"
@@ -4246,6 +4608,12 @@
    "work": "",
    "employment": "",
    "pay": "$150k–$200k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 200000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-09-18"
@@ -4264,6 +4632,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4287,6 +4656,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-09-16"
@@ -4305,6 +4675,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4333,6 +4704,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4361,6 +4733,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4384,6 +4757,13 @@
    "work": "On-site",
    "employment": "Temporary",
    "pay": "$22 an hour",
+   "rate": {
+    "lo": 22,
+    "hi": 22,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 22,
    "facts": [
     [
@@ -4407,6 +4787,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4430,6 +4811,12 @@
    "work": "",
    "employment": "",
    "pay": "$193k–$291k a year",
+   "rate": {
+    "lo": 193000,
+    "hi": 291000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 92.78846153846153,
    "facts": [],
    "firstSeen": "2026-09-15"
@@ -4449,6 +4836,12 @@
    "work": "Hybrid",
    "employment": "",
    "pay": "$296k–$444k a year",
+   "rate": {
+    "lo": 296000,
+    "hi": 444000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 142.30769230769232,
    "facts": [],
    "firstSeen": "2026-09-14"
@@ -4467,6 +4860,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-09-09"
@@ -4485,6 +4879,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-09-09"
@@ -4503,6 +4898,7 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4526,6 +4922,12 @@
    "work": "",
    "employment": "",
    "pay": "$150k–$200k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 200000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-09-04"
@@ -4544,6 +4946,12 @@
    "work": "",
    "employment": "",
    "pay": "$132k–$198k a year",
+   "rate": {
+    "lo": 132000,
+    "hi": 198000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 63.46153846153846,
    "facts": [],
    "firstSeen": "2026-09-04"
@@ -4562,6 +4970,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-09-04"
@@ -4581,6 +4995,12 @@
    "work": "",
    "employment": "",
    "pay": "$252k–$315k a year",
+   "rate": {
+    "lo": 252000,
+    "hi": 315000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 121.15384615384616,
    "facts": [],
    "firstSeen": "2026-09-02"
@@ -4599,6 +5019,13 @@
    "work": "",
    "employment": "",
    "pay": "$27.25 an hour",
+   "rate": {
+    "lo": 27.25,
+    "hi": 27.25,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 27.25,
    "facts": [
     [
@@ -4626,6 +5053,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-08-31"
@@ -4644,6 +5077,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4667,6 +5101,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-08-22"
@@ -4686,6 +5121,12 @@
    "work": "",
    "employment": "",
    "pay": "$213k–$266k a year",
+   "rate": {
+    "lo": 212800,
+    "hi": 266000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 102.3076923076923,
    "facts": [],
    "firstSeen": "2026-08-21"
@@ -4704,6 +5145,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4731,6 +5173,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$207k–$230k a year",
+   "rate": {
+    "lo": 207000,
+    "hi": 230000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 99.51923076923077,
    "facts": [],
    "firstSeen": "2026-08-19"
@@ -4749,6 +5197,12 @@
    "work": "",
    "employment": "",
    "pay": "$150k–$300k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 300000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-08-18"
@@ -4767,6 +5221,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4790,6 +5245,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$300k–$500k a year",
+   "rate": {
+    "lo": 300000,
+    "hi": 500000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 144.23076923076923,
    "facts": [],
    "firstSeen": "2026-08-17"
@@ -4808,6 +5269,7 @@
    "work": "Hybrid",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-08-17"
@@ -4826,6 +5288,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-08-12"
@@ -4844,6 +5312,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-08-12"
@@ -4876,6 +5350,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4899,6 +5374,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$120k–$200k a year",
+   "rate": {
+    "lo": 120000,
+    "hi": 200000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 57.69230769230769,
    "facts": [],
    "firstSeen": "2026-08-10"
@@ -4917,6 +5398,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -4940,6 +5422,13 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$25 an hour",
+   "rate": {
+    "lo": 25,
+    "hi": 25,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 25,
    "facts": [],
    "firstSeen": "2026-08-06"
@@ -4958,6 +5447,12 @@
    "work": "",
    "employment": "",
    "pay": "$28–$33 an hour",
+   "rate": {
+    "lo": 28,
+    "hi": 33,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 28,
    "facts": [
     [
@@ -4981,6 +5476,13 @@
    "work": "On-site",
    "employment": "Temporary",
    "pay": "$20 an hour",
+   "rate": {
+    "lo": 20,
+    "hi": 20,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 20,
    "facts": [
     [
@@ -5007,6 +5509,12 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "$120k–$295k a year",
+   "rate": {
+    "lo": 120000,
+    "hi": 295000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 57.69230769230769,
    "facts": [],
    "firstSeen": "2026-07-28"
@@ -5025,6 +5533,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-07-28"
@@ -5051,6 +5565,13 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "CA$30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "CA$",
+    "pre": ""
+   },
    "payLow": 30,
    "facts": [
     [
@@ -5074,6 +5595,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$110k–$140k a year",
+   "rate": {
+    "lo": 110000,
+    "hi": 140000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 52.88461538461539,
    "facts": [
     [
@@ -5097,6 +5624,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-21"
@@ -5115,6 +5643,12 @@
    "work": "Hybrid",
    "employment": "Full-time",
    "pay": "$239k–$328k a year",
+   "rate": {
+    "lo": 239000,
+    "hi": 328000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 114.90384615384616,
    "facts": [],
    "firstSeen": "2026-07-21"
@@ -5133,6 +5667,12 @@
    "work": "",
    "employment": "",
    "pay": "$26–$30 an hour",
+   "rate": {
+    "lo": 26,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 26,
    "facts": [],
    "firstSeen": "2026-07-20"
@@ -5151,6 +5691,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5174,6 +5715,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5201,6 +5743,13 @@
    "work": "On-site",
    "employment": "Contract",
    "pay": "$35 an hour",
+   "rate": {
+    "lo": 35,
+    "hi": 35,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 35,
    "facts": [
     [
@@ -5228,6 +5777,12 @@
    "work": "",
    "employment": "",
    "pay": "$125k–$185k a year",
+   "rate": {
+    "lo": 125000,
+    "hi": 185000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 60.09615384615385,
    "facts": [],
    "firstSeen": "2026-07-14"
@@ -5246,6 +5801,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5264,6 +5820,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5282,6 +5839,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5301,6 +5859,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$120k–$200k a year",
+   "rate": {
+    "lo": 120000,
+    "hi": 200000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 57.69230769230769,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5319,6 +5883,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5337,6 +5902,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5355,6 +5921,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5373,6 +5940,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5391,6 +5959,7 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-07-13"
@@ -5412,6 +5981,12 @@
    "work": "Remote",
    "employment": "",
    "pay": "$200k–$275k a year",
+   "rate": {
+    "lo": 200000,
+    "hi": 275000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 96.15384615384616,
    "facts": [],
    "firstSeen": "2026-07-07"
@@ -5502,6 +6077,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5529,6 +6105,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5552,6 +6129,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$239k–$328k a year",
+   "rate": {
+    "lo": 239000,
+    "hi": 328000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 114.90384615384616,
    "facts": [],
    "firstSeen": "2026-06-05"
@@ -5570,6 +6153,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$120k–$230k a year",
+   "rate": {
+    "lo": 120000,
+    "hi": 230000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 57.69230769230769,
    "facts": [],
    "firstSeen": "2026-06-05"
@@ -5586,6 +6175,7 @@
    "work": "On-site",
    "employment": "Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5610,6 +6200,12 @@
    "work": "",
    "employment": "",
    "pay": "$270k–$365k a year",
+   "rate": {
+    "lo": 270000,
+    "hi": 365000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 129.80769230769232,
    "facts": [],
    "firstSeen": "2026-06-03"
@@ -5628,6 +6224,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-05-29"
@@ -5646,6 +6243,12 @@
    "work": "",
    "employment": "",
    "pay": "$27–$33.25 an hour",
+   "rate": {
+    "lo": 27,
+    "hi": 33.25,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 27,
    "facts": [
     [
@@ -5669,6 +6272,13 @@
    "work": "",
    "employment": "",
    "pay": "$26 an hour",
+   "rate": {
+    "lo": 26,
+    "hi": 26,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 26,
    "facts": [
     [
@@ -5692,6 +6302,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5715,6 +6326,12 @@
    "work": "",
    "employment": "",
    "pay": "$99k–$149k a year",
+   "rate": {
+    "lo": 99000,
+    "hi": 149300,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 47.59615384615385,
    "facts": [],
    "firstSeen": "2026-05-12"
@@ -5747,6 +6364,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5770,6 +6388,13 @@
    "work": "",
    "employment": "",
    "pay": "$300 an hour",
+   "rate": {
+    "lo": 300,
+    "hi": 300,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 300,
    "facts": [],
    "firstSeen": "2026-05-08"
@@ -5802,6 +6427,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5827,6 +6453,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-04-29"
@@ -5845,6 +6472,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5871,6 +6499,12 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "$127k–$225k a year",
+   "rate": {
+    "lo": 127000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 61.05769230769231,
    "facts": [],
    "firstSeen": "2026-04-22"
@@ -5890,6 +6524,12 @@
    "work": "",
    "employment": "",
    "pay": "$161k–$241k a year",
+   "rate": {
+    "lo": 160800,
+    "hi": 241000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 77.3076923076923,
    "facts": [],
    "firstSeen": "2026-04-20"
@@ -5908,6 +6548,12 @@
    "work": "",
    "employment": "",
    "pay": "$26–$30 an hour",
+   "rate": {
+    "lo": 26,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 26,
    "facts": [],
    "firstSeen": "2026-04-17"
@@ -5926,6 +6572,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -5949,6 +6596,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$260k–$290k a year",
+   "rate": {
+    "lo": 260000,
+    "hi": 290000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 125,
    "facts": [],
    "firstSeen": "2026-04-14"
@@ -5967,6 +6620,12 @@
    "work": "",
    "employment": "",
    "pay": "$140k–$200k a year",
+   "rate": {
+    "lo": 140000,
+    "hi": 200000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 67.3076923076923,
    "facts": [],
    "firstSeen": "2026-04-07"
@@ -5990,6 +6649,12 @@
    "work": "Remote",
    "employment": "Full-time",
    "pay": "$170k–$220k a year",
+   "rate": {
+    "lo": 170000,
+    "hi": 220000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 81.73076923076923,
    "facts": [],
    "firstSeen": "2026-03-30"
@@ -6008,6 +6673,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-03-23"
@@ -6026,6 +6692,12 @@
    "work": "",
    "employment": "",
    "pay": "$26–$35 an hour",
+   "rate": {
+    "lo": 26,
+    "hi": 35,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 26,
    "facts": [
     [
@@ -6049,6 +6721,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6074,6 +6747,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-02-12"
@@ -6092,6 +6766,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-02-10"
@@ -6110,6 +6785,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2026-02-09"
@@ -6128,6 +6809,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$295k–$385k a year",
+   "rate": {
+    "lo": 295000,
+    "hi": 385000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 141.82692307692307,
    "facts": [],
    "firstSeen": "2026-01-23"
@@ -6146,6 +6833,13 @@
    "work": "",
    "employment": "",
    "pay": "$30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 30,
    "facts": [
     [
@@ -6169,6 +6863,13 @@
    "work": "",
    "employment": "",
    "pay": "$32 an hour",
+   "rate": {
+    "lo": 32,
+    "hi": 32,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 32,
    "facts": [
     [
@@ -6192,6 +6893,7 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-01-14"
@@ -6210,6 +6912,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-01-12"
@@ -6228,6 +6931,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-01-06"
@@ -6246,6 +6950,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-01-06"
@@ -6264,6 +6969,13 @@
    "work": "",
    "employment": "",
    "pay": "$26 an hour",
+   "rate": {
+    "lo": 26,
+    "hi": 26,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 26,
    "facts": [
     [
@@ -6287,6 +6999,13 @@
    "work": "Remote",
    "employment": "Contract",
    "pay": "$30 per approved hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "approved hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 30,
    "facts": [
     [
@@ -6310,6 +7029,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$150k–$225k a year",
+   "rate": {
+    "lo": 150000,
+    "hi": 225000,
+    "per": "year",
+    "cur": "$"
+   },
    "payLow": 72.11538461538461,
    "facts": [],
    "firstSeen": "2025-11-04"
@@ -6330,6 +7055,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2025-10-09"
@@ -6348,6 +7074,13 @@
    "work": "",
    "employment": "",
    "pay": "$30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 30,
    "facts": [],
    "firstSeen": "2025-09-05"
@@ -6368,6 +7101,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2025-07-30"
@@ -6388,6 +7122,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2025-06-06"
@@ -6408,6 +7143,7 @@
    "work": "",
    "employment": "",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [],
    "firstSeen": "2025-05-17"
@@ -6426,6 +7162,12 @@
    "work": "On-site",
    "employment": "Full-time",
    "pay": "$31–$43 an hour",
+   "rate": {
+    "lo": 31,
+    "hi": 43,
+    "per": "hour",
+    "cur": "$"
+   },
    "payLow": 31,
    "facts": [
     [
@@ -6463,6 +7205,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6500,6 +7243,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6537,6 +7281,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6574,6 +7319,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6611,6 +7357,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6648,6 +7395,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6685,6 +7433,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6722,6 +7471,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6759,6 +7509,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6796,6 +7547,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6833,6 +7585,7 @@
    "work": "Remote",
    "employment": "Temporary/Contract",
    "pay": "",
+   "rate": null,
    "payLow": 0,
    "facts": [
     [
@@ -6856,6 +7609,13 @@
    "work": "",
    "employment": "",
    "pay": "$30 an hour",
+   "rate": {
+    "lo": 30,
+    "hi": 30,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 30,
    "facts": [
     [
@@ -6879,6 +7639,13 @@
    "work": "",
    "employment": "",
    "pay": "$32 an hour",
+   "rate": {
+    "lo": 32,
+    "hi": 32,
+    "per": "hour",
+    "cur": "$",
+    "pre": ""
+   },
    "payLow": 32,
    "facts": [],
    "firstSeen": "2024-05-14"

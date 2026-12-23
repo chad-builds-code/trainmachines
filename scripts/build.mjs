@@ -1,6 +1,7 @@
 // Turns data/jobs.json into a static site in dist/.
 import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
-import { CATS, makeGroups, where, languagesIn } from './groups.mjs';
+import { CATS, makeGroups, where, languagesIn, SEARCH_NAMES, PLACES } from './groups.mjs';
+import { PAY_GROUPS, payStats, money, csvCell } from './pay.mjs';
 const root = new URL('../', import.meta.url), read = f => readFile(new URL(f, root), 'utf8');
 const cfg = JSON.parse(await read('site.config.json')), { checked, jobs } = JSON.parse(await read('data/jobs.json')), companies = JSON.parse(await read('data/companies.json'));
 const origin = `https://${cfg.domain}`;
@@ -44,24 +45,29 @@ const alerts = (cat = '', lang = '') => !alertsOn ? '' : `<section class="alerts
 const counter = cfg.goatcounter ? `<script data-goatcounter="https://${encodeURIComponent(cfg.goatcounter)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : '';
 const track = (kind, ...bits) => `data-goatcounter-click="${esc([kind, ...bits].join(' | ').slice(0, 180))}"`;
 
-const page = ({ title, desc, path, body, cls = '', script = '', noindex }) => `<!doctype html>
+const kindOf = Object.fromEntries(companies.map(c => [c.name, c.kind]));
+const pays = PAY_GROUPS.map(g => ({ ...g, path: `/pay/${g.slug}/`, jobs: jobs.filter(j => g.test(j, kindOf[j.company])) })).map(g => ({ ...g, s: payStats(g.jobs) }));
+const payFor = j => pays.find(g => g.s.rows.length && g.test(j, kindOf[j.company]));
+const ld = o => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...o }).replace(/</g, '\\u003c')}</script>`;
+const crumbs = (...c) => ld({ '@type': 'BreadcrumbList', itemListElement: [['Jobs', '/'], ...c].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: origin + path })) });
+const page = ({ title, desc, path, body, cls = '', script = '', noindex, data = '' }) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${origin}${path}">`}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${origin}${path}"><meta property="og:image" content="${origin}/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff5c38"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,500..900&family=Instrument+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/site.css"></head><body class="${cls}">
+<link rel="stylesheet" href="/site.css">${data}</head><body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="top"><a class="logo" href="/">Train Machines</a><div><a href="/#board">Jobs</a><a href="/#platforms">Platforms</a><a href="/employers/">Employers</a></div></nav>
+<nav class="top"><a class="logo" href="/">Train Machines</a><div><a href="/#board">Jobs</a><a href="/pay/">Pay</a><a href="/#platforms">Platforms</a><a href="/employers/">Employers</a></div></nav>
 <main id="main">${body}</main>
 <footer><div><a class="logo" href="/">Train Machines</a><p>We list jobs. We don’t hire for them. You always apply on the company’s own site, and a real employer never asks you to pay for work.</p></div>
-<ul>${Object.entries(CATS).map(([k, c]) => `<li><a href="/work/${k}/">${c[0]}</a></li>`).join('')}</ul><ul><li><a href="/#platforms">Platforms</a></li><li><a href="/employers/">Employers</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="mailto:${cfg.contact}">Contact</a></li></ul></footer>
+<ul>${Object.entries(CATS).map(([k, c]) => `<li><a href="/work/${k}/">${c[0]}</a></li>`).join('')}</ul><ul><li><a href="/pay/">Pay</a></li><li><a href="/remote/">Remote</a></li>${PLACES.map(p => `<li><a href="/in/${p.slug}/">${p.name}</a></li>`).join('')}</ul><ul><li><a href="/#platforms">Platforms</a></li><li><a href="/employers/">Employers</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="mailto:${cfg.contact}">Contact</a></li></ul></footer>
 ${script}${counter}</body></html>`;
 
 const out = new URL('dist/', root), paths = [];
 await rm(out, { recursive: true, force: true }); await mkdir(out, { recursive: true });
-const put = async (path, html) => { const d = new URL('.' + path, out); await mkdir(d, { recursive: true }); await writeFile(new URL('index.html', d), html); paths.push(path); };
+const put = async (path, html) => { const d = new URL('.' + path, out); await mkdir(d, { recursive: true }); await writeFile(new URL('index.html', d), html); if (!html.includes('content="noindex"')) paths.push(path); };
 await cp(new URL('src/assets/', root), out, { recursive: true });
 
 const byCat = k => groups.filter(g => g.cat === k), total = jobs.length, nco = new Set(jobs.map(j => j.company)).size;
@@ -70,7 +76,7 @@ const tools = (cats) => `<div class="tools" role="search"><label class="find"><s
 <div class="more"><label><input type="checkbox" id="remote">Remote</label><label><input type="checkbox" id="paid">Pay listed</label><label><input type="checkbox" id="saved">Saved</label><label class="sort">Sort <select id="sort"><option value="new">Newest</option><option value="pay">Highest pay</option></select></label><output id="found" aria-live="polite"></output>${alertsOn ? '<a class="tell" href="#alerts">Email me new ones</a>' : ''}</div></div>`;
 const none = `<div id="none" hidden><b>No jobs match that.</b><p>Try a broader word or clear the filters.</p><button id="clear">Clear filters</button>${alertsOn ? '<a class="tell" href="#alerts">Email me when one opens</a>' : ''}</div>`;
 
-await put('/', page({ title: 'Train Machines: robot operator, data labeling and AI training jobs', path: '/', cls: 'home',
+await put('/', page({ title: 'Train Machines: robot operator, data labeling and AI training jobs', path: '/', cls: 'home', data: ld({ '@type': 'WebSite', name: cfg.name, url: origin + '/', description: 'A job board for people who train robots and AI' }),
   desc: `${total} open jobs training robots and AI: robot operators, data collectors, annotators and AI trainers at ${nco} companies. Updated daily from company hiring pages.`,
   body: `<section class="hero"><svg id="scene" role="img" aria-label="A robot arm at a table with a mug, a duck, a plant and a banana"></svg>
 <div class="say"><h1>Get paid to train machines</h1><p>${total} open jobs driving robots, recording tasks, labeling data and coaching AI, at ${nco} companies.</p><a class="go" href="#board">See the jobs</a></div>
@@ -81,15 +87,52 @@ ${alerts()}<section class="platforms" id="platforms"><div><h2>Sign up once, get 
 <section class="hire"><h2>Hiring people to train your machines?</h2><p>If your company has a public careers page, we can add it to the daily check.</p><a class="go" href="/employers/">Add your jobs</a></section>`,
   script: '<script src="/board.js" defer></script><script src="/scene.js" defer></script>' }));
 
-for (const k of Object.keys(CATS)) { const l = byCat(k); await put(`/work/${k}/`, page({ title: `${CATS[k][0]}: ${plural(count(l), 'open job')} | Train Machines`, path: `/work/${k}/`, desc: CATS[k][1], cls: 'sub',
-  body: `<header class="band ${k}"><h1>${CATS[k][0]}</h1><p>${CATS[k][1]}</p></header><section class="board">${tools(false)}<section class="cat ${k} bare" data-cat="${k}"><ul>${l.map(row).join('')}</ul></section>${none}</section>${alerts(k)}`, script: '<script src="/board.js" defer></script>' })); }
+// A few true sentences about any set of openings, so list pages say something useful at the top.
+const listed = list => { const n = list.length, cos = Object.entries(list.reduce((m, j) => (m[j.company] = (m[j.company] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1]), st = payStats(list), remote = list.filter(j => j.work === 'Remote').length;
+  const and = xs => xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`;
+  return [`${plural(n, 'opening')} at ${cos.length === 1 ? cos[0][0] : `${cos.length} companies${cos.length > 3 ? `, with the most at ${and(cos.slice(0, 3).map(c => c[0]))}` : `: ${and(cos.map(c => c[0]))}`}`}.`,
+    remote && remote < n ? `${remote} ${remote === 1 ? 'is' : 'are'} remote.` : '', st.n >= 5 ? `Of the ${st.n} that list hourly pay in US dollars, starting pay runs from ${money(st.low)} to ${money(st.high)}.` : ''].filter(Boolean).join(' '); };
+const listPage = ({ path, h1, title, intro, color, body, script = '<script src="/board.js" defer></script>', noindex, cat = '' }) => put(path, page({ title, path, desc: intro, cls: 'sub', noindex, data: crumbs([h1, path]),
+  body: `<header class="band ${color}"><h1>${esc(h1)}</h1><p>${esc(intro)}</p></header><section class="board">${tools(false)}${body}${none}</section>${alerts(cat)}`, script }));
+
+for (const k of Object.keys(CATS)) { const l = byCat(k), js = l.flatMap(g => g.list), pay = pays.filter(g => g.s.rows.length && g.jobs.some(j => j.cat === k));
+  await listPage({ path: `/work/${k}/`, h1: SEARCH_NAMES[k], title: `${SEARCH_NAMES[k]} (${js.length} open) | Train Machines`, color: k, cat: k, noindex: !js.length, intro: `${CATS[k][1]} ${listed(js)}`,
+    body: `${pay.length ? `<p class="see">${pay.map(g => `<a href="${g.path}">What ${g.name.toLowerCase()} earn</a>`).join('')}</p>` : ''}<section class="cat ${k} bare" data-cat="${k}"><ul>${l.map(row).join('')}</ul></section>` }); }
+
+// Remote and city pages: the same rows, narrowed to the openings that qualify.
+const narrow = ok => groups.map(g => ({ ...g, list: g.list.filter(ok), variants: g.variants.filter(ok) })).filter(g => g.list.length).map(g => { const p = g.list.filter(j => j.pay).sort((a, b) => a.payLow - b.payLow), d = [...new Set(p.map(j => j.pay))];
+  return { ...g, places: [...new Set(g.list.flatMap(j => j.places))], works: [...new Set(g.list.map(j => j.work))], work: new Set(g.list.map(j => j.work)).size === 1 ? g.list[0].work : '', posted: g.list[0].posted, payLow: p[0]?.payLow || 0, pay: d.length > 1 ? d[0].replace(/^(From |Up to )?/, 'From ').replace(/–[^ ]+/, '') : d[0] || '' }; });
+const spread = gs => Object.keys(CATS).map(k => [k, gs.filter(g => g.cat === k)]).filter(x => x[1].length).map(([k, l]) => section(k, l, 'h2')).join('');
+{ const gs = narrow(j => j.work === 'Remote'), js = gs.flatMap(g => g.list);
+  await listPage({ path: '/remote/', h1: 'Remote AI training and robotics jobs', title: `Remote AI training and robotics jobs (${js.length} open) | Train Machines`, color: 'teach', noindex: js.length < 3, intro: `${listed(js)} Remote often still means living in a particular country, so check the location first.`, body: spread(gs) }); }
+for (const pl of PLACES) { const gs = narrow(j => j.places.some(p => pl.match.test(p))), js = gs.flatMap(g => g.list);
+  await listPage({ path: `/in/${pl.slug}/`, h1: `Robotics and AI training jobs in ${pl.name}`, title: `Robotics and AI training jobs in ${pl.name} (${js.length} open) | Train Machines`, color: 'run', noindex: js.length < 3, intro: listed(js), body: spread(gs) }); }
+
+// Pay pages.
+const slugOf = new Map(groups.flatMap(g => g.list.map(j => [j, g.slug])));
+const bars = g => { const rows = [...g.s.rows].sort((a, b) => b.rate.lo - a.rate.lo || b.rate.hi - a.rate.hi), max = Math.ceil(g.s.top / 10) * 10;
+  return `<div class="bars" style="--med:${g.s.median ? g.s.median / max * 100 : 0}%"><ul>${rows.map(j => `<li><a href="/jobs/${slugOf.get(j)}/"><b>${esc(j.title)}</b><span>${esc([j.company, j.places[0]].filter(Boolean).join(', '))}</span></a><div class="rail"><i style="left:${(j.rate.lo / max * 100).toFixed(1)}%;width:${((j.rate.hi - j.rate.lo) / max * 100).toFixed(1)}%"></i></div><strong>${esc(j.pay.replace(' an hour', ''))}</strong></li>`).join('')}</ul></div>`; };
+const answer = g => { const s = g.s; return s.median ? `Advertised starting pay for ${g.name.toLowerCase()} runs from ${money(s.low)} to ${money(s.high)} an hour, with a median of ${money(s.median)}. That is based on ${s.n} open jobs at ${s.companies} ${s.companies === 1 ? 'company' : 'companies'} that list US pay, checked ${day(checked, 1)}.` : `${plural(s.rows.length, 'open job')} currently ${s.rows.length === 1 ? 'lists' : 'list'} US hourly pay, too few for a fair median. Checked ${day(checked, 1)}.`; };
+const method = rows => { const ca = rows.filter(j => j.places.some(p => /California|, CA\b|San Francisco|San Jose|Santa Clara|Sunnyvale/.test(p))).length; return `<div class="about"><h2>How we get these numbers</h2><p>Every day we read open jobs on company hiring pages and keep the ones that state hourly pay in US dollars. Where a job gives a range, starting pay is the bottom of it. The median is the middle job when they are lined up by starting pay.</p><p>These are advertised rates, not what people report earning. ${ca} of these ${rows.length} jobs are in California, and a few companies post many of them, so pay elsewhere may differ. We leave out bonuses, benefits, overtime and jobs that don’t list pay.</p><p><a href="/pay/data.csv" download>Download all the pay data</a>. You’re welcome to quote it with a link to this page.</p></div>`; };
+const dataset = (name, description, path) => ld({ '@type': 'Dataset', name, description, url: origin + path, dateModified: checked.slice(0, 10), creator: { '@type': 'Organization', name: cfg.name, url: origin }, isAccessibleForFree: true, distribution: { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${origin}/pay/data.csv` } });
+for (const g of pays) { const s = g.s, open = g.jobs.length, range = s.n ? `${money(s.low)} to ${money(s.high)} an hour` : '';
+  await put(g.path, page({ title: `How much do ${g.name.toLowerCase()} make?${s.median ? ` ${money(s.median)} an hour median` : ''} | Train Machines`, path: g.path, cls: 'sub', noindex: !s.rows.length, desc: answer(g), data: crumbs(['Pay', '/pay/'], [g.name, g.path]) + dataset(`Advertised pay for ${g.name.toLowerCase()}`, answer(g), g.path),
+    body: `<header class="band ${g.key === 'collect' ? 'collect' : 'operate'} paytop"><div><a class="tag" href="/pay/">Pay</a><h1>How much do ${g.name.toLowerCase()} make?</h1><p>${answer(g)}</p></div>${s.median ? `<p class="big"><b>${money(s.median)}</b><span>an hour, median starting pay</span><span>About $${Math.round(s.median * 2080 / 1000)},000 a year at 40 hours a week</span></p>` : ''}</header>
+<section class="paylist"><h2>${s.rows.length ? 'Every open job that lists pay' : 'No open jobs list pay today'}</h2>${s.rows.length ? bars(g) : ''}<p class="fine">${open - s.rows.length ? `${plural(open - s.rows.length, 'other open job')} in this group ${open - s.rows.length === 1 ? 'doesn’t' : 'don’t'} list US hourly pay. ` : ''}<a href="/work/${g.key === 'collect' ? 'collect' : 'operate'}/">See all the jobs</a></p></section>
+<div class="detail">${method(g.s.rows)}<div class="about"><h2>Compare</h2><ul class="cmp">${pays.filter(x => x !== g && x.s.rows.length).map(x => `<li><a href="${x.path}">${x.name}</a> <b>${x.s.median ? `${money(x.s.median)} median` : plural(x.s.rows.length, 'job')}</b></li>`).join('')}</ul></div></div>${alerts(g.key === 'collect' ? 'collect' : 'operate')}`, script: '<script src="/board.js" defer></script>' })); }
+{ const live = pays.filter(g => g.s.rows.length), best = live.filter(g => g.s.median), text = `What companies advertise for hands-on robot and AI training work: ${best.map(g => `${g.name.toLowerCase()} start at a median of ${money(g.s.median)} an hour`).join(', ')}. Checked ${day(checked, 1)}.`;
+  const top = Math.max(...best.map(g => g.s.high), 1), max = Math.ceil(top / 10) * 10;
+  await put('/pay/', page({ title: 'Robot operator and AI data job pay, updated daily | Train Machines', path: '/pay/', cls: 'sub', desc: text, data: crumbs(['Pay', '/pay/']) + dataset('Advertised pay for robot and AI data jobs', text, '/pay/'),
+    body: `<header class="band label"><h1>What people earn training machines</h1><p>${text}</p></header><section class="paylist"><h2>Starting pay, by job</h2><div class="bars"><ul>${best.map(g => `<li><a href="${g.path}"><b>${g.name}</b><span>${g.s.n} jobs at ${g.s.companies} companies</span></a><div class="rail"><i style="left:${g.s.low / max * 100}%;width:${(g.s.high - g.s.low) / max * 100}%"></i><u style="left:${g.s.median / max * 100}%"></u></div><strong>${money(g.s.median)} median</strong></li>`).join('')}</ul></div><p class="fine">Bars run from the lowest to the highest starting pay. The dark mark is the median. Data labeling and AI coaching jobs aren’t shown because too few of them list US hourly pay.</p></section><div class="detail">${method(live.flatMap(g => g.s.rows))}</div>${alerts()}`, script: '<script src="/board.js" defer></script>' }));
+  const rows = jobs.filter(j => j.rate && !/^manual/.test(j.feed)).map(j => [j.company, j.title, CATS[j.cat][0], j.places.join('; '), j.work, (j.rate.pre || '').trim(), j.rate.lo, j.rate.hi, { $: 'USD', 'CA$': 'CAD', '£': 'GBP', '€': 'EUR' }[j.rate.cur] || j.rate.cur, j.rate.per, j.posted, j.url]);
+  await writeFile(new URL('pay/data.csv', out), [['company', 'title', 'type', 'location', 'setting', 'qualifier', 'pay_low', 'pay_high', 'currency', 'per', 'posted', 'url'], ...rows].map(r => r.map(csvCell).join(',')).join('\n') + '\n'); }
 
 for (const g of groups) {
   const many = g.list.length > 1, v = [...g.variants].sort((a, b) => a.name.localeCompare(b.name));
-  const info = [['Company', `${esc(g.company)}<small>${esc(about[g.company] || '')}</small>`], ['Pay', esc(g.pay || g.list[0].payNote) || 'Not in the posting'], ['Where', esc(g.places.length > 1 && g.places.length < 5 ? g.places.join('; ') : where(g) || 'See the posting')], ...(g.works.some(Boolean) ? [['Setting', esc(g.works.filter(Boolean).join(' or '))]] : []),
+  const info = [['Company', `${esc(g.company)}<small>${esc(about[g.company] || '')}</small>`], ['Pay', (esc(g.pay || g.list[0].payNote) || 'Not in the posting') + (payFor(g.list[0]) ? `<small><a href="${payFor(g.list[0]).path}">Compare pay for ${payFor(g.list[0]).name.toLowerCase()}</a></small>` : '')], ['Where', esc(g.places.length > 1 && g.places.length < 5 ? g.places.join('; ') : where(g) || 'See the posting')], ...(g.works.some(Boolean) ? [['Setting', esc(g.works.filter(Boolean).join(' or '))]] : []),
     ['Posted', day(g.posted, 1)], ...(!many && g.list[0].employment ? [['Type', esc(g.list[0].employment)]] : [])];
   const like = byCat(g.cat).filter(x => x !== g).sort((a, b) => (b.work === g.work) - (a.work === g.work)).slice(0, 5);
-  await put(`/jobs/${g.slug}/`, page({ title: `${g.title} at ${g.company} | Train Machines`, path: `/jobs/${g.slug}/`, cls: 'sub', desc: `${g.title} at ${g.company}. ${[where(g), g.pay].filter(Boolean).join('. ')}.`,
+  await put(`/jobs/${g.slug}/`, page({ title: `${g.title} at ${g.company} | Train Machines`, path: `/jobs/${g.slug}/`, cls: 'sub', data: crumbs([SEARCH_NAMES[g.cat], `/work/${g.cat}/`], [g.title, `/jobs/${g.slug}/`]), desc: `${g.title} at ${g.company}. ${[where(g), g.pay].filter(Boolean).join('. ')}.`,
     body: `<header class="band ${g.cat}"><a class="tag" href="/work/${g.cat}/">${CATS[g.cat][0]}</a><h1>${esc(g.title)}</h1><p>${esc(g.company)}${many ? `, ${g.list.length} openings` : ''}</p>${many ? '<a class="go" href="#openings">Choose an opening</a>' : `<a class="go" ${track('apply', g.company, g.list[0].title)} href="${link(g.list[0].url)}" target="_blank" rel="noopener">Apply at ${esc(g.company)}</a>`}</header>
 <div class="detail"><dl>${info.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
 <div class="about"><h2>The work</h2><p>${esc(g.list[0].about) || CATS[g.cat][1]}</p>${g.facts.length ? `<h2>${many ? 'Mentioned in at least one posting' : g.company === 'Claru' ? 'What you need to know' : 'Mentioned in the posting'}</h2><ul class="facts">${g.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}${!many && g.places.length > 4 ? `<h2>Locations</h2><p>${esc(g.places.join('; '))}</p>` : ''}<p class="fine">This is our summary. ${g.company === 'Claru' ? 'Check the full project details on Claru before you start.' : `Read the full posting at ${esc(g.company)} before you apply.`}</p></div></div>

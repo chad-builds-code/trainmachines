@@ -15,6 +15,9 @@ No dependencies; needs Node 20 or later.
 - **Contact address and domain:** `site.config.json`.
 - **Pages and text:** `scripts/build.mjs`. **Look:** `src/assets/site.css`. **Robot:** `src/assets/scene.js`.
 
+- **Cities with their own page, and page headings:** the end of `scripts/groups.mjs`. City pages with fewer than three jobs hide themselves from search engines.
+- **Pay pages:** which jobs count is in `scripts/pay.mjs`. A median needs at least five jobs.
+
 ## How it stays current
 
 `.github/workflows/daily.yml` runs every day at 10:17 UTC: it pulls jobs, rebuilds and deploys to GitHub Pages.

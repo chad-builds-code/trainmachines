@@ -36,3 +36,14 @@ export function makeGroups(jobs) {
 
 export const where = g => { const p = g.places.map(x => x.replace(/, United States( of America)?$/, '')); const main = p.length === 0 ? '' : p.length > 3 ? `${p.length} locations` : p.length > 1 ? `${p[0]} +${p.length - 1}` : p[0];
   return g.work === 'Remote' ? (!main || /remote/i.test(main) ? main || 'Remote' : `Remote, ${main}`) : main; };
+
+// Page headings use the words people search for; the board keeps the shorter names above.
+export const SEARCH_NAMES = {
+  operate: 'Robot operator and teleoperation jobs', collect: 'Robot and AI data collection jobs', label: 'Data labeling and annotation jobs',
+  teach: 'AI training jobs', run: 'AI data operations jobs', build: 'AI and robotics data engineering jobs',
+};
+export const PLACES = [
+  { slug: 'san-francisco', name: 'San Francisco', match: /San Francisco|California - SF/ },
+  { slug: 'new-york', name: 'New York', match: /New York/ },
+  { slug: 'san-jose', name: 'San Jose and Silicon Valley', match: /San Jose|Santa Clara|Sunnyvale|Mountain View|Palo Alto|Redwood City|San Carlos/ },
+];

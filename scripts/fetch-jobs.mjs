@@ -79,7 +79,7 @@ await Promise.all(Array.from({ length: 14 }, async () => {
       jobs.push({ feed: c.feed, id: j.id, company: c.name, title: j.title.replace(/\s+/g, ' ').trim(), cat, url: j.url, posted: j.posted.slice(0, 10),
         places, work: j.remote || places.some(p => /\bremote\b/i.test(p)) || /\bremote\b|work from home/i.test(j.title) ? 'Remote' : j.hybrid || j.places.some(p => /hybrid/i.test(p)) ? 'Hybrid'
           : j.remote === false || /on-?site/i.test(j.title + j.places) ? 'On-site' : '', // blank when the feed doesn't say
-        employment: j.employment, pay: showPay(pay), payLow: pay ? (pay.per === 'year' ? pay.lo / 2080 : pay.lo) : 0, facts: facts(j) });
+        employment: j.employment, pay: showPay(pay), rate: pay || null, payLow: pay ? (pay.per === 'year' ? pay.lo / 2080 : pay.lo) : 0, facts: facts(j) });
     }
   }
 }));
