@@ -63,7 +63,8 @@
     });
     form.addEventListener('submit', e => {
       if (!lang.value && !boxes.some(b => b.checked)) boxes.forEach(b => b.checked = true); // no choice means everything
-      const place = form.elements.metadata__place; lang.disabled = !lang.value; place.disabled = !place.value.trim(); setTimeout(() => lang.disabled = place.disabled = false);
+      const place = $('#alert-place'); lang.disabled = !lang.value; place.disabled = !place.value.trim(); setTimeout(() => lang.disabled = place.disabled = false);
+      if ('inbox' in form.dataset) return;
       if ('preview' in form.dataset) { e.preventDefault(); $('#alert-note').textContent = 'Preview only: this form isn’t connected to an email service yet.'; return; }
       $('#alert-note').textContent = 'Finish in the tab that just opened, then check your inbox for the confirmation link.';
     });

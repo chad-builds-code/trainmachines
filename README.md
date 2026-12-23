@@ -26,9 +26,10 @@ Postings older than three years are dropped.
 
 ## Email alerts and click counts
 
-Settings live in `site.config.json`. Until they are filled in, the sign-up form stays hidden and nothing is tracked.
+Settings live in `site.config.json`. Leave `goatcounter` empty and nothing is tracked.
 
-- `buttondown`: your Buttondown username. Turns the sign-up form on.
+- `forms`: where the employer, contact and sign-up forms are emailed, through FormSubmit. The first entry triggers an activation email; click its link once. FormSubmit also gives you a random code you can use here instead of the address.
+- `buttondown`: your Buttondown username. Job sign-ups then go to Buttondown instead of the inbox. Import earlier sign-ups by hand.
 - `goatcounter`: your GoatCounter site code. Counts page views and clicks on apply links.
 - `operator` and `postal`: who runs the site and a mailing address. Needed before emails can send.
 
