@@ -27,7 +27,7 @@ export function makeGroups(jobs) {
     const pays = list.filter(j => j.pay).sort((a, b) => a.payLow - b.payLow), distinct = [...new Set(pays.map(j => j.pay))];
     groups.push({ slug: s, title, company: first.company, cat: first.cat, list, places, posted: first.posted,
       work: works.length === 1 ? works[0] : '', works, pay: distinct.length > 1 ? distinct[0].replace(/^(From |Up to )?/, 'From ').replace(/–[^ ]+/, '') : distinct[0] || '', payLow: pays[0]?.payLow || 0,
-      facts: [...new Set(list.flatMap(j => j.facts.map(f => f[1])))], variants: list.map(j => ({ ...j, name: rest(j) || j.places[0] || j.title })),
+      facts: [...new Set(list.flatMap(j => j.facts.map(f => f[1])))], variants: list.map(j => ({ ...j, name: closed(rest(j)) || j.places[0] || j.title })),
       lang: first.company === 'RWS' && many });
   }
   groups.sort((a, b) => b.posted.localeCompare(a.posted));
@@ -47,3 +47,5 @@ export const PLACES = [
   { slug: 'new-york', name: 'New York', match: /New York/ },
   { slug: 'san-jose', name: 'San Jose and Silicon Valley', match: /San Jose|Santa Clara|Sunnyvale|Mountain View|Palo Alto|Redwood City|San Carlos/ },
 ];
+// Trimming shared words off a title can drop its last bracket, so put it back.
+export function closed(s) { return s && s.split('(').length > s.split(')').length ? s + ')' : s; }

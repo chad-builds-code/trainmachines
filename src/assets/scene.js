@@ -16,7 +16,7 @@
 
   function layout() {
     W = hero.clientWidth; H = hero.clientHeight; const wide = W >= 900;
-    X0 = wide ? W * .43 : W * .03; SW = wide ? Math.min(W * .54, 860) : W * .94; if (wide) X0 = W - SW - W * .03;
+    X0 = wide ? W * .43 : W * .03; SW = wide ? Math.min(W * .54, 860) : W * .94; if (wide) X0 = W - SW - Math.max(W * .03, (W - 1320) / 2 - 160); // stay beside the text on very wide screens
     u = Math.max(.56, Math.min(1.22, SW / 620)); Y = H - (wide ? 92 : 78);
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.replaceChildren();
     base = { x: X0 + SW * .85, y: Y - 108 * u }; L1 = L2 = SW * .415;
