@@ -31,7 +31,7 @@
   }
   function sort() {
     const pay = $('#sort').value === 'pay';
-    $$('.board .cat ul').forEach(ul => ul.append(...[...ul.children].sort((a, b) => pay ? b.dataset.v - a.dataset.v : b.querySelector('time').dateTime.localeCompare(a.querySelector('time').dateTime))));
+    $$('.board .cat ul').forEach(ul => ul.append(...[...ul.children].sort((a, b) => pay ? b.dataset.v - a.dataset.v : (b.dataset.f || 0) - (a.dataset.f || 0) || b.querySelector('time').dateTime.localeCompare(a.querySelector('time').dateTime))));
   }
   if (q) {
     const u = new URLSearchParams(location.search);

@@ -35,3 +35,9 @@ Settings live in `site.config.json`. Leave `goatcounter` empty and nothing is tr
 
 `npm run preview` builds the site with the form visible but not connected. `npm run email` saves this week's email to `out/weekly.html`.
 `.github/workflows/weekly.yml` runs on Tuesdays at 15:00 UTC. Add your Buttondown API key as the repository secret `BUTTONDOWN_API_KEY` and it creates a draft for you to check. Set the repository variable `EMAIL_MODE` to `send` to send without checking.
+
+## Featuring a paid job
+
+Add `{ "slug": "company-job-title", "until": "2027-01-22" }` to `data/featured.json` and push to `main`. The slug is the last part of the job's address on this site. It moves to the top of its section with a Featured label until that date. If the job isn't on the board yet, add it to `data/manual-jobs.json` first.
+
+`scripts/indexnow.mjs` tells Bing and other IndexNow search engines about the pages after each deploy.

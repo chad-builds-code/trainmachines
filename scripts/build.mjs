@@ -19,14 +19,17 @@ const PLATFORMS = [
   ['TELUS Digital', 'https://www.telusinternational.ai/', 'Search and AI rating'], ['DataForce', 'https://dataforcecommunity.transperfect.com/', 'TransPerfect’s contributor site'],
 ];
 
-const groups = makeGroups(jobs);
+// Paid placements: [{ "slug": "company-job-title", "until": "2027-01-22" }]. The slug is the last part of the job's address.
+const today = new Date().toISOString().slice(0, 10), featured = new Set(JSON.parse(await read('data/featured.json')).filter(f => f.until >= today).map(f => f.slug));
+const groups = makeGroups(jobs).map(g => ({ ...g, featured: featured.has(g.slug) })).sort((a, b) => b.featured - a.featured);
+for (const s of featured) if (!groups.some(g => g.slug === s)) console.warn(`Featured job not found: ${s}`);
 const about = Object.fromEntries(companies.map(c => [c.name, c.about])); about.Claru = 'Real-world video for AI and robotics';
 const count = list => list.reduce((n, g) => n + g.list.length, 0);
 
 const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>';
-const row = g => `<li class="job" data-c="${g.cat}" data-s="${g.slug}" data-v="${g.payLow.toFixed(1)}" data-n="${g.list.length}" data-q="${esc(`${g.title} ${g.company}`.toLowerCase())}" data-k="${esc(JSON.stringify(g.variants.map(v => [+(v.work === 'Remote'), +!!v.pay, [v.name, ...v.places, v.work, v.employment, ...v.facts.map(f => f[1])].join(' ').toLowerCase()])))}">
+const row = g => `<li class="job${g.featured ? ' featured" data-f="1' : ''}" data-c="${g.cat}" data-s="${g.slug}" data-v="${g.payLow.toFixed(1)}" data-n="${g.list.length}" data-q="${esc(`${g.title} ${g.company}`.toLowerCase())}" data-k="${esc(JSON.stringify(g.variants.map(v => [+(v.work === 'Remote'), +!!v.pay, [v.name, ...v.places, v.work, v.employment, ...v.facts.map(f => f[1])].join(' ').toLowerCase()])))}">
 <button class="save" aria-pressed="false" aria-label="Save ${esc(g.title)} at ${esc(g.company)}">${star}</button>
-<a href="/jobs/${g.slug}/"><b>${esc(g.title)}</b>${g.list.length > 1 ? `<i class="n">${g.list.length} openings</i>` : ''}<span class="co">${esc(g.company)}</span></a>
+<a href="/jobs/${g.slug}/"><b>${esc(g.title)}</b>${g.list.length > 1 ? `<i class="n">${g.list.length} openings</i>` : ''}${g.featured ? '<i class="n">Featured</i>' : ''}<span class="co">${esc(g.company)}</span></a>
 <span class="pl">${esc(where(g))}</span><span class="pay">${esc(g.pay)}</span><time datetime="${g.posted}">${day(g.posted)}</time></li>`;
 const section = (k, list, h = 'h3') => `<section class="cat ${k}" id="${k}" data-cat="${k}"><header><${h}><a href="/work/${k}/">${CATS[k][0]}</a></${h}><p>${CATS[k][1]}</p></header><ul>${list.map(row).join('')}</ul></section>`;
 
@@ -59,14 +62,14 @@ const page = ({ title, desc, path, body, cls = '', script = '', noindex, data = 
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${origin}${path}">`}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${origin}${path}"><meta property="og:image" content="${origin}/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff5c38"><link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,500..900&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="apple-touch-icon" href="/icon.png"><meta property="og:site_name" content="Train Machines">${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ''}
+<link rel="preload" href="/anybody.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">${data}</head><body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="top"><a class="logo" href="/">Train Machines</a><div><a href="/#board">Jobs</a><a href="/pay/">Pay</a><a href="/#platforms">Platforms</a><a href="/employers/">Employers</a>${alertsOn ? `<a class="sign" href="${body.includes('id="alerts"') ? '' : '/'}#alerts">Get job emails</a>` : ''}</div></nav>
 <main id="main">${body}</main>
 <footer><div><a class="logo" href="/">Train Machines</a><p>We list jobs. We don’t hire for them. You always apply on the company’s own site, and a real employer never asks you to pay for work.</p></div>
-<ul>${Object.entries(CATS).map(([k, c]) => `<li><a href="/work/${k}/">${c[0]}</a></li>`).join('')}</ul><ul><li><a href="/pay/">Pay</a></li><li><a href="/remote/">Remote</a></li>${PLACES.map(p => `<li><a href="/in/${p.slug}/">${p.name}</a></li>`).join('')}</ul><ul><li><a href="/#platforms">Platforms</a></li><li><a href="/employers/">Employers</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/contact/">Contact</a></li></ul></footer>
+<ul>${Object.entries(CATS).map(([k, c]) => `<li><a href="/work/${k}/">${c[0]}</a></li>`).join('')}</ul><ul><li><a href="/pay/">Pay</a></li><li><a href="/remote/">Remote</a></li>${PLACES.map(p => `<li><a href="/in/${p.slug}/">${p.name}</a></li>`).join('')}</ul><ul><li><a href="/#platforms">Platforms</a></li><li><a href="/employers/">Employers</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://hiredinrobotics.com/">Robotics engineering jobs</a></li></ul></footer>
 ${script}${counter}</body></html>`;
 
 const out = new URL('dist/', root), paths = [];
@@ -80,7 +83,7 @@ const tools = (cats) => `<div class="tools" role="search"><label class="find"><s
 <div class="more"><label><input type="checkbox" id="remote">Remote</label><label><input type="checkbox" id="paid">Pay listed</label><label><input type="checkbox" id="saved">Saved</label><label class="sort">Sort <select id="sort"><option value="new">Newest</option><option value="pay">Highest pay</option></select></label><output id="found" aria-live="polite"></output>${alertsOn ? '<a class="tell" href="#alerts">Email me new ones</a>' : ''}</div></div>`;
 const none = `<div id="none" hidden><b>No jobs match that.</b><p>Try a broader word or clear the filters.</p><button id="clear">Clear filters</button>${alertsOn ? '<a class="tell" href="#alerts">Email me when one opens</a>' : ''}</div>`;
 
-await put('/', page({ title: 'Train Machines: robot operator, data labeling and AI training jobs', path: '/', cls: 'home', data: ld({ '@type': 'WebSite', name: cfg.name, url: origin + '/', description: 'A job board for people who train robots and AI' }),
+await put('/', page({ title: 'Train Machines: robot operator, data labeling and AI training jobs', path: '/', cls: 'home', data: ld({ '@graph': [{ '@type': 'WebSite', name: cfg.name, url: origin + '/', description: 'A job board for people who train robots and AI' }, { '@type': 'Organization', name: cfg.name, url: origin + '/', logo: origin + '/icon.png', email: cfg.contact }] }),
   desc: `${total} open jobs training robots and AI: robot operators, data collectors, annotators and AI trainers at ${nco} companies. Updated daily from company hiring pages.`,
   body: `<section class="hero"><svg id="scene" role="img" aria-label="A robot arm at a table with a mug, a duck, a plant and a banana"></svg>
 <div class="say"><h1>Get paid to train machines</h1><p>${total} open jobs driving robots, recording tasks, labeling data and coaching AI, at ${nco} companies.</p><div class="acts"><a class="go" href="#board">See the jobs</a>${alertsOn ? '<a class="go line" href="#alerts">Email me new ones</a>' : ''}</div></div>
@@ -88,7 +91,7 @@ await put('/', page({ title: 'Train Machines: robot operator, data labeling and 
 <section class="board" id="board"><div class="head"><h2>Open jobs</h2><p>Checked ${day(checked, 1)}. Every listing links to the company’s own posting.</p></div>${tools(true)}${Object.keys(CATS).filter(k => byCat(k).length).map(k => section(k, byCat(k))).join('')}${none}</section>
 ${alerts()}<section class="platforms" id="platforms"><div><h2>Sign up once, get matched to tasks</h2><p>These platforms take applications year-round and don’t post individual jobs. Work comes and goes, so many people join a few. We don’t vet them, and none paid to be here.</p></div>
 <ul>${PLATFORMS.map(([n, u, d]) => `<li><a ${track('platform', n)} href="${u}" rel="noopener nofollow" target="_blank"><b>${n}</b><span>${d}</span></a></li>`).join('')}</ul></section>
-<section class="hire"><h2>Hiring people to train your machines?</h2><p>If your company has a public careers page, we can add it to the daily check.</p><a class="go" href="/employers/">Add your jobs</a></section>`,
+<section class="hire"><h2>Hiring people to train your machines?</h2><p>Put a job at the top of its section for $199, or ask us to add your careers page to the daily check.</p><a class="go" href="/employers/">Post a job</a></section>`,
   script: '<script src="/board.js" defer></script><script src="/scene.js" defer></script>' }));
 
 // A few true sentences about any set of openings, so list pages say something useful at the top.
@@ -143,14 +146,19 @@ for (const g of groups) {
 ${many ? `<section class="openings" id="openings"><h2>${g.list.length} openings</h2>${v.length > 8 ? '<label class="find"><span class="vh">Filter openings</span><input id="oq" type="search" placeholder="Filter by language or place" autocomplete="off"></label>' : ''}<ul>${v.map(x => `<li data-q="${esc([g.title, g.company, x.name, ...x.places, x.work].join(' ').toLowerCase())}"><a ${track('apply', g.company, x.title)} href="${link(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b><span>${esc([x.places.length > 2 ? `${x.places.length} locations` : x.places.join(', '), x.pay].filter((s, i, a) => s && s !== x.name).join(' · '))}</span></a></li>`).join('')}</ul></section>` : ''}
 ${alerts(g.cat, languagesIn(g.title)[0])}${like.length ? `<section class="board like"><h2>Similar jobs</h2><section class="cat ${g.cat} bare"><ul>${like.map(row).join('')}</ul></section></section>` : ''}`, script: '<script src="/board.js" defer></script>' }));
 }
-await put('/employers/', page({ title: 'Add your jobs | Train Machines', path: '/employers/', cls: 'sub', desc: 'Get your robot operator, data labeling and AI training roles listed on Train Machines.',
-  body: `<header class="band label ask"><div><h1>Add your jobs</h1><p>Send us your careers page and we’ll check it every day, so new roles appear and filled ones drop off without you doing anything.</p></div>
+await put('/employers/', page({ title: 'Post a robot operator or AI training job | Train Machines', path: '/employers/', cls: 'sub', desc: 'Feature a robot operator, data collection, labeling or AI training job from $199 for 30 days, or get introduced to candidates and pay only if you hire.',
+  body: `<header class="band label ask"><div><h1>Hire people to train your machines</h1><p>${total} jobs from ${nco} companies are on the board today. Tell us what you’re hiring for and we’ll reply by email.</p></div>
 <form class="card" ${formTo('Employer: add our jobs', '/thanks/employers/')}
+<label>What do you need?<select name="need" required><option value="">Choose one</option>${['Featured job, $199', 'Launch bundle, $500', 'Introductions, pay on hire', 'Add our careers page', 'Something else'].map(o => `<option>${o}</option>`).join('')}</select></label>
 <label>Careers page or job link<input name="careers_page" required inputmode="url" autocapitalize="none" autocomplete="url" maxlength="300" placeholder="yourcompany.com/careers"></label>
 <label>Work email<input type="email" name="email" required autocomplete="email" maxlength="200" placeholder="you@yourcompany.com"></label>
 <label>Anything we should know? <small>Optional</small><textarea name="notes" rows="2" maxlength="2000"></textarea></label>
-<label class="tick"><input type="checkbox" name="wants_featured" value="yes"><span>Tell me about paid ways to promote our jobs</span></label>
-<button>Send my jobs</button><p class="fine">We only use this to reply and list your jobs. <a href="/privacy/">Privacy</a></p></form></header>
+<button>Send</button><p class="fine">We only use this to reply and list your jobs. <a href="/privacy/">Privacy</a></p></form></header>
+<section class="plans"><h2>What it costs</h2><ul>
+<li><h3>Featured job</h3><p class="price">$199<span> for 30 days</span></p><p>One job at the top of its section, labeled as featured. People apply on your own site.</p></li>
+<li><h3>Launch bundle</h3><p class="price">$500<span> for 3 months</span></p><p>Up to three jobs featured at a time, and you can swap them. Engineering roles can go on Hired in Robotics instead.</p></li>
+<li><h3>Introductions</h3><p class="price">Pay on hire</p><p>We contact candidates, ask their permission, and introduce the ones who want the role. We agree the fee in writing before we start.</p></li></ul>
+<p class="fine">You don’t pay on this page. We reply with an invoice, and your job is featured once it’s paid.</p></section>
 <div class="detail"><div class="about"><h2>What fits here</h2><p>Robot operators and teleoperators, data collectors, annotators, AI trainers and evaluators, and the people who run or build those programs.</p></div><div class="about"><h2>What we connect to</h2><p>Public job boards on Greenhouse, Lever, Ashby, Workable and SmartRecruiters. If you use something else, send the link anyway and we’ll take a look.</p></div></div>` }));
 await put('/contact/', page({ title: 'Contact | Train Machines', path: '/contact/', cls: 'sub', desc: 'Send Train Machines a question, a correction or an idea.',
   body: `<header class="band teach ask"><div><h1>Contact us</h1><p>Questions, corrections or a job that looks wrong. To list your company’s jobs, <a href="/employers/">use this form</a> instead. We can’t help with applications, since those go straight to the company.</p></div>
@@ -165,12 +173,13 @@ await put('/privacy/', page({ title: 'Privacy | Train Machines', path: '/privacy
 <h2>If you sign up for emails</h2><p>We keep your email address and what you chose on the form: types of work, language, city or country, remote only, and whether employers can ask to contact you. We use it to send you matching jobs, and to count how many people want each kind of work.</p><p>${inbox ? 'We’ll ask you to confirm your address before we send any job emails.' : 'Buttondown, our email service, stores the list and sends the emails. It may record whether an email was delivered, opened or clicked.'}</p><p>We don’t sell the list. We don’t give your details to an employer unless you ticked that box and then said yes to that employer.</p>
 <h2>If you fill in a form</h2><p>FormSubmit passes what you send in our ${inbox ? 'sign-up, employer and contact' : 'employer and contact'} forms to our Google email inbox. FormSubmit says it keeps a copy for 30 days. We use employer and contact messages to reply to you and to list your jobs.</p>
 <h2>Leaving, and deleting your data</h2><p>Every email has an unsubscribe link. To see, correct or delete what we hold, write to <a href="mailto:${cfg.contact}">${cfg.contact}</a>. We keep your details until you unsubscribe or ask us to delete them.</p></div><div class="about">
-<h2>When you browse</h2><p>${cfg.goatcounter || preview ? 'We count page views and clicks on apply links with GoatCounter. It sets no cookies and doesn’t store your IP address. ' : ''}Jobs you save stay in your own browser.</p><p>GitHub hosts this site and Google supplies its fonts, so both receive your IP address when a page loads.</p>
+<h2>When you browse</h2><p>${cfg.goatcounter || preview ? 'We count page views and clicks on apply links with GoatCounter. It sets no cookies and doesn’t store your IP address. ' : ''}Jobs you save stay in your own browser.</p><p>GitHub hosts this site, so it receives your IP address when a page loads.</p>
 <h2>When you apply</h2><p>You leave this site and apply with the company. Its own privacy policy covers what you send it. We never see your application.</p>
 <h2>Who we are</h2><p>${esc(cfg.operator || 'Train Machines')}${cfg.postal ? `<br>${esc(cfg.postal)}` : ''}<br><a href="mailto:${cfg.contact}">${cfg.contact}</a></p></div></div>` }));
 await writeFile(new URL('404.html', out), page({ title: 'Page not found | Train Machines', path: '/404', desc: 'Page not found', cls: 'sub', noindex: 1, body: `<header class="band operate"><h1>That job is gone</h1><p>It was probably filled or taken down. The open ones are all on the board.</p><a class="go" href="/#board">See open jobs</a></header>` }));
 await writeFile(new URL('sitemap.xml', out), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(p => `<url><loc>${origin}${p}</loc><lastmod>${checked.slice(0, 10)}</lastmod></url>`).join('')}</urlset>`);
-await writeFile(new URL('robots.txt', out), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+await writeFile(new URL('robots.txt', out), `# Search engines and AI assistants are welcome here.\nUser-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
+if (cfg.indexNowKey) await writeFile(new URL(`${cfg.indexNowKey}.txt`, out), cfg.indexNowKey);
 await writeFile(new URL('CNAME', out), cfg.domain + '\n'); await writeFile(new URL('.nojekyll', out), '');
 console.log(`${paths.length} pages, ${groups.length} rows, ${total} jobs`);
 if (!alertsOn) console.log('Email sign-up is off: add your Buttondown username to site.config.json');
