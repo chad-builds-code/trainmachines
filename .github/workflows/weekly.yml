@@ -1,0 +1,21 @@
+name: Weekly job email
+on:
+  schedule:
+    - cron: "0 15 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm run email
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          # Creates a draft for you to check. Set the repository variable EMAIL_MODE to "send" to make it automatic.
+          EMAIL_MODE: ${{ vars.EMAIL_MODE }}
