@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T10:58:24.462Z",
+ "checked": "2026-12-24T11:03:47.481Z",
  "jobs": [
   {
    "feed": "ashby/handshake",
@@ -20,6 +20,35 @@
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-23"
+  },
+  {
+   "feed": "ashby/humanoid",
+   "id": "8262fb81-570b-461d-be2d-20d065235487",
+   "company": "Humanoid",
+   "title": "Robotics Control Engineer — Whole-Body Control & Teleoperation",
+   "cat": "build",
+   "url": "https://jobs.ashbyhq.com/humanoid/8262fb81-570b-461d-be2d-20d065235487",
+   "posted": "2026-12-23",
+   "places": [
+    "US, Boston, MA"
+   ],
+   "work": "On-site",
+   "employment": "Full-time",
+   "pay": "$200k–$300k a year",
+   "rate": {
+    "lo": 200000,
+    "hi": 300000,
+    "per": "year",
+    "cur": "$"
+   },
+   "payLow": 96.15384615384616,
+   "facts": [
+    [
+     "vr",
+     "Uses VR gear"
+    ]
+   ],
+   "firstSeen": "2026-12-24"
   },
   {
    "feed": "greenhouse/anthropic",
@@ -4407,33 +4436,6 @@
    "firstSeen": "2026-09-29"
   },
   {
-   "feed": "ashby/hud",
-   "id": "3fd8c6f6-e42a-484f-9de8-b51f5849be91",
-   "company": "HUD",
-   "title": "Research Engineer, Robotics Data",
-   "cat": "build",
-   "url": "https://jobs.ashbyhq.com/hud/3fd8c6f6-e42a-484f-9de8-b51f5849be91",
-   "posted": "2026-09-28",
-   "places": [
-    "San Francisco",
-    "Singapore",
-    "Remote (Asia)",
-    "Remote (North America)"
-   ],
-   "work": "Remote",
-   "employment": "Full-time",
-   "pay": "$100k–$230k a year",
-   "rate": {
-    "lo": 100000,
-    "hi": 230000,
-    "per": "year",
-    "cur": "$"
-   },
-   "payLow": 48.07692307692308,
-   "facts": [],
-   "firstSeen": "2026-09-28"
-  },
-  {
    "feed": "greenhouse/vay",
    "id": "4954209101",
    "company": "Vay",
@@ -6397,44 +6399,6 @@
    },
    "payLow": 300,
    "facts": [],
-   "firstSeen": "2026-05-08"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "adf2ce84-802a-4ab8-aa91-8ea9d8883280",
-   "company": "RWS",
-   "title": "Brazilian Portuguese - Literature & Linguistics Subject Matter Expert (SME)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/adf2ce84-802a-4ab8-aa91-8ea9d8883280",
-   "posted": "2026-05-08",
-   "places": [
-    "Rio de Janeiro",
-    "Salvador",
-    "Fortaleza",
-    "Belo Horizonte",
-    "Manaus",
-    "Curitiba, Parana",
-    "Belém",
-    "Porto Alegre",
-    "Goiânia",
-    "Campinas",
-    "Guarulhos",
-    "São Luís",
-    "Maceió",
-    "Natal",
-    "João Pessoa"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
    "firstSeen": "2026-05-08"
   },
   {
