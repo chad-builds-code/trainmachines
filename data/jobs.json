@@ -1,6 +1,36 @@
 {
- "checked": "2026-12-24T11:03:47.481Z",
+ "checked": "2026-12-25T10:56:41.718Z",
  "jobs": [
+  {
+   "feed": "lever/rws",
+   "id": "2b9c7795-7f12-4ab2-8e62-be0091176b0a",
+   "company": "RWS",
+   "title": "Voice Recording Specialists - Taiwanese Mandarin",
+   "cat": "collect",
+   "url": "https://jobs.lever.co/rws/2b9c7795-7f12-4ab2-8e62-be0091176b0a",
+   "posted": "2026-12-23",
+   "places": [
+    "Beijing",
+    "Banqiao",
+    "Taipei",
+    "Tainan",
+    "Taoyuan",
+    "Shanghai",
+    "Hong Kong"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
   {
    "feed": "ashby/handshake",
    "id": "79a0ae9f-2034-414c-b77b-273d2345fe7f",
@@ -124,6 +154,141 @@
    "firstSeen": "2026-12-22"
   },
   {
+   "feed": "lever/rws",
+   "id": "001f3fde-8137-4928-baa6-2aa8ce4e28cf",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Indonesian",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/001f3fde-8137-4928-baa6-2aa8ce4e28cf",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "155b3ae2-f114-4f8e-af48-d16feb382ce2",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Portuguese",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/155b3ae2-f114-4f8e-af48-d16feb382ce2",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "1974678e-b722-4d93-9e19-395ee7e8e42a",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Vietnamese",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/1974678e-b722-4d93-9e19-395ee7e8e42a",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "22e732dc-e4bd-47ac-aca8-16af730ca951",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - French",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/22e732dc-e4bd-47ac-aca8-16af730ca951",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "32023f0f-9fea-4ad8-93cf-5c07f0033ce8",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Saudi Arabic",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/32023f0f-9fea-4ad8-93cf-5c07f0033ce8",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
    "feed": "ashby/handshake",
    "id": "3d928aaf-7344-4d02-a0ad-b1b6ed5ce664",
    "company": "Handshake",
@@ -143,6 +308,33 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "feed": "lever/rws",
+   "id": "587e137c-1490-419f-87e6-f5984a54b445",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Spanish",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/587e137c-1490-419f-87e6-f5984a54b445",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
    "feed": "ashby/handshake",
    "id": "9c8b9739-d5c6-4dc0-bd89-fe0b1171c990",
    "company": "Handshake",
@@ -160,6 +352,60 @@
    "payLow": 0,
    "facts": [],
    "firstSeen": "2026-12-21"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "9d57f717-bdab-439c-b95e-87397191b06b",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Malay",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/9d57f717-bdab-439c-b95e-87397191b06b",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "9dd22138-4b11-403a-82e3-71e63279500e",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - German",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/9dd22138-4b11-403a-82e3-71e63279500e",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "lever/rws",
@@ -190,6 +436,60 @@
     ]
    ],
    "firstSeen": "2026-12-21"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "ae8ab0ed-cffd-4475-879a-b5efc7506a96",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/ae8ab0ed-cffd-4475-879a-b5efc7506a96",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "f8a4c8c2-a29b-4986-93a2-cb58da3ecae3",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Thai",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/f8a4c8c2-a29b-4986-93a2-cb58da3ecae3",
+   "posted": "2026-12-21",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai",
+    "Shenzhen"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/handshake",
@@ -328,6 +628,32 @@
     ]
    ],
    "firstSeen": "2026-12-18"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "c3c39412-1b06-4d4d-b8d3-ecb6c7b32ba1",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Korean",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/c3c39412-1b06-4d4d-b8d3-ecb6c7b32ba1",
+   "posted": "2026-12-18",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "lever/rws",
@@ -614,6 +940,32 @@
     ]
    ],
    "firstSeen": "2026-12-14"
+  },
+  {
+   "feed": "lever/rws",
+   "id": "b166ffae-152d-47b3-ab73-493cba12b7d5",
+   "company": "RWS",
+   "title": "Multilingual AI Data Annotator & Evaluator - Japanese",
+   "cat": "label",
+   "url": "https://jobs.lever.co/rws/b166ffae-152d-47b3-ab73-493cba12b7d5",
+   "posted": "2026-12-14",
+   "places": [
+    "Beijing",
+    "Hong Kong",
+    "Shanghai"
+   ],
+   "work": "Remote",
+   "employment": "Temporary/Contract",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/sunday",
