@@ -1,6 +1,106 @@
 {
- "checked": "2026-12-26T10:46:17.055Z",
+ "checked": "2026-12-27T10:48:56.840Z",
  "jobs": [
+  {
+   "feed": "greenhouse/scaleai",
+   "id": "4767068005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Superintelligence",
+   "cat": "run",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005",
+   "posted": "2026-12-26",
+   "places": [
+    "San Francisco, CA",
+    "New York, NY"
+   ],
+   "work": "",
+   "employment": "",
+   "pay": "$152k–$190k a year",
+   "rate": {
+    "lo": 152000,
+    "hi": 190000,
+    "per": "year",
+    "cur": "$"
+   },
+   "payLow": 73.07692307692308,
+   "facts": [],
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "feed": "greenhouse/scaleai",
+   "id": "4767070005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Legal Superintelligence",
+   "cat": "run",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005",
+   "posted": "2026-12-26",
+   "places": [
+    "San Francisco, CA",
+    "New York, NY"
+   ],
+   "work": "",
+   "employment": "",
+   "pay": "$152k–$190k a year",
+   "rate": {
+    "lo": 152000,
+    "hi": 190000,
+    "per": "year",
+    "cur": "$"
+   },
+   "payLow": 73.07692307692308,
+   "facts": [],
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "feed": "greenhouse/scaleai",
+   "id": "4767072005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Finance Superintelligence",
+   "cat": "run",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005",
+   "posted": "2026-12-26",
+   "places": [
+    "San Francisco, CA",
+    "New York, NY"
+   ],
+   "work": "",
+   "employment": "",
+   "pay": "$152k–$190k a year",
+   "rate": {
+    "lo": 152000,
+    "hi": 190000,
+    "per": "year",
+    "cur": "$"
+   },
+   "payLow": 73.07692307692308,
+   "facts": [],
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "feed": "greenhouse/scaleai",
+   "id": "4767074005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Scientific Superintelligence",
+   "cat": "run",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005",
+   "posted": "2026-12-26",
+   "places": [
+    "San Francisco, CA",
+    "New York, NY"
+   ],
+   "work": "",
+   "employment": "",
+   "pay": "$152k–$190k a year",
+   "rate": {
+    "lo": 152000,
+    "hi": 190000,
+    "per": "year",
+    "cur": "$"
+   },
+   "payLow": 73.07692307692308,
+   "facts": [],
+   "firstSeen": "2026-12-27"
+  },
   {
    "feed": "lever/rws",
    "id": "2b9c7795-7f12-4ab2-8e62-be0091176b0a",
