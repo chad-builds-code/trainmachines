@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T10:48:56.840Z",
+ "checked": "2026-12-28T11:03:57.943Z",
  "jobs": [
   {
    "feed": "greenhouse/scaleai",
@@ -3305,44 +3305,6 @@
    "firstSeen": "2026-10-21"
   },
   {
-   "feed": "lever/rws",
-   "id": "50e8adfb-d9f6-4a82-9c9f-6e87b8defb07",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Lao (Laos)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/50e8adfb-d9f6-4a82-9c9f-6e87b8defb07",
-   "posted": "2026-10-21",
-   "places": [
-    "Vientiane",
-    "Savannakhet",
-    "Pakse",
-    "Pakxan",
-    "Luang Prabang",
-    "Thakhek",
-    "Vang Vieng",
-    "Xayaboury",
-    "Muang Xai",
-    "Phonsavan",
-    "Attapeu",
-    "Saravan",
-    "Louang Namtha",
-    "Sekong",
-    "Sam Neua"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
    "feed": "smartrecruiters/digitaldividedata",
    "id": "744000156853459",
    "company": "Digital Divide Data",
@@ -3390,44 +3352,6 @@
     "Borgarnes",
     "Vestmannaeyjar",
     "Höfn"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "af968999-dd6a-4133-975d-2921ddc90535",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Assamese",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/af968999-dd6a-4133-975d-2921ddc90535",
-   "posted": "2026-10-21",
-   "places": [
-    "Guwahati",
-    "Dibrugarh",
-    "Jorhat",
-    "Silchar",
-    "Nagaon",
-    "Tinsukia",
-    "Tezpur",
-    "Sivasagar",
-    "Golaghat",
-    "North Lakhimpur",
-    "Dhemaji",
-    "Bongaigaon",
-    "Dhubri",
-    "Barpeta",
-    "Mangaldoi"
    ],
    "work": "Remote",
    "employment": "Temporary/Contract",
