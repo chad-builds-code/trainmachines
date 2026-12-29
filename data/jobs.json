@@ -1,6 +1,30 @@
 {
- "checked": "2026-12-28T11:03:57.943Z",
+ "checked": "2026-12-29T11:01:12.540Z",
  "jobs": [
+  {
+   "feed": "greenhouse/humansignal",
+   "id": "6306950004",
+   "company": "HumanSignal",
+   "title": "Freelance Graphic Designer – AI Training",
+   "cat": "teach",
+   "url": "https://job-boards.greenhouse.io/humansignal/jobs/6306950004",
+   "posted": "2026-12-28",
+   "places": [
+    "Bangkok, Thailand"
+   ],
+   "work": "",
+   "employment": "",
+   "pay": "",
+   "rate": null,
+   "payLow": 0,
+   "facts": [
+    [
+     "contract",
+     "Contract or freelance"
+    ]
+   ],
+   "firstSeen": "2026-12-29"
+  },
   {
    "feed": "greenhouse/scaleai",
    "id": "4767068005",
@@ -15,14 +39,14 @@
    ],
    "work": "",
    "employment": "",
-   "pay": "$152k–$190k a year",
+   "pay": "$122k–$190k a year",
    "rate": {
-    "lo": 152000,
+    "lo": 121600,
     "hi": 190000,
     "per": "year",
     "cur": "$"
    },
-   "payLow": 73.07692307692308,
+   "payLow": 58.46153846153846,
    "facts": [],
    "firstSeen": "2026-12-27"
   },
@@ -40,14 +64,14 @@
    ],
    "work": "",
    "employment": "",
-   "pay": "$152k–$190k a year",
+   "pay": "$122k–$190k a year",
    "rate": {
-    "lo": 152000,
+    "lo": 121600,
     "hi": 190000,
     "per": "year",
     "cur": "$"
    },
-   "payLow": 73.07692307692308,
+   "payLow": 58.46153846153846,
    "facts": [],
    "firstSeen": "2026-12-27"
   },
@@ -65,14 +89,14 @@
    ],
    "work": "",
    "employment": "",
-   "pay": "$152k–$190k a year",
+   "pay": "$122k–$190k a year",
    "rate": {
-    "lo": 152000,
+    "lo": 121600,
     "hi": 190000,
     "per": "year",
     "cur": "$"
    },
-   "payLow": 73.07692307692308,
+   "payLow": 58.46153846153846,
    "facts": [],
    "firstSeen": "2026-12-27"
   },
@@ -90,14 +114,14 @@
    ],
    "work": "",
    "employment": "",
-   "pay": "$152k–$190k a year",
+   "pay": "$122k–$190k a year",
    "rate": {
-    "lo": 152000,
+    "lo": 121600,
     "hi": 190000,
     "per": "year",
     "cur": "$"
    },
-   "payLow": 73.07692307692308,
+   "payLow": 58.46153846153846,
    "facts": [],
    "firstSeen": "2026-12-27"
   },
@@ -655,36 +679,6 @@
    "firstSeen": "2026-12-18"
   },
   {
-   "feed": "greenhouse/humansignal",
-   "id": "6300217004",
-   "company": "HumanSignal",
-   "title": "Freelance Brand Designer – AI Training",
-   "cat": "teach",
-   "url": "https://job-boards.greenhouse.io/humansignal/jobs/6300217004",
-   "posted": "2026-12-18",
-   "places": [
-    "Germany"
-   ],
-   "work": "",
-   "employment": "",
-   "pay": "Up to $30 an hour",
-   "rate": {
-    "lo": 30,
-    "hi": 30,
-    "per": "hour",
-    "cur": "$",
-    "pre": "Up to "
-   },
-   "payLow": 30,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-18"
-  },
-  {
    "feed": "ashby/encord",
    "id": "74229265-e723-450c-85c9-a7cd5f94d407",
    "company": "Encord",
@@ -989,36 +983,6 @@
   },
   {
    "feed": "greenhouse/humansignal",
-   "id": "6291512004",
-   "company": "HumanSignal",
-   "title": "Freelance Content Marketing Specialist – AI Training",
-   "cat": "teach",
-   "url": "https://job-boards.greenhouse.io/humansignal/jobs/6291512004",
-   "posted": "2026-12-14",
-   "places": [
-    "Germany"
-   ],
-   "work": "",
-   "employment": "",
-   "pay": "Up to $30 an hour",
-   "rate": {
-    "lo": 30,
-    "hi": 30,
-    "per": "hour",
-    "cur": "$",
-    "pre": "Up to "
-   },
-   "payLow": 30,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "feed": "greenhouse/humansignal",
    "id": "6292088004",
    "company": "HumanSignal",
    "title": "Freelance Content Marketing Specialist – AI Training",
@@ -1066,30 +1030,6 @@
     ]
    ],
    "firstSeen": "2026-12-25"
-  },
-  {
-   "feed": "ashby/sunday",
-   "id": "bcfa4fd3-e934-4d52-bc7e-0d39bcc3f5d4",
-   "company": "Sunday",
-   "title": "Evaluations Operations Lead",
-   "cat": "run",
-   "url": "https://jobs.ashbyhq.com/sunday/bcfa4fd3-e934-4d52-bc7e-0d39bcc3f5d4",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "work": "On-site",
-   "employment": "Full-time",
-   "pay": "$150k–$320k a year",
-   "rate": {
-    "lo": 150000,
-    "hi": 320000,
-    "per": "year",
-    "cur": "$"
-   },
-   "payLow": 72.11538461538461,
-   "facts": [],
-   "firstSeen": "2026-12-14"
   },
   {
    "feed": "ashby/handshake",
@@ -1151,36 +1091,6 @@
    "pay": "",
    "rate": null,
    "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "feed": "greenhouse/humansignal",
-   "id": "6289482004",
-   "company": "HumanSignal",
-   "title": "Freelance Social Media Manager – AI Training",
-   "cat": "teach",
-   "url": "https://job-boards.greenhouse.io/humansignal/jobs/6289482004",
-   "posted": "2026-12-11",
-   "places": [
-    "Germany"
-   ],
-   "work": "",
-   "employment": "",
-   "pay": "Up to $30 an hour",
-   "rate": {
-    "lo": 30,
-    "hi": 30,
-    "per": "hour",
-    "cur": "$",
-    "pre": "Up to "
-   },
-   "payLow": 30,
    "facts": [
     [
      "contract",
@@ -5335,30 +5245,6 @@
    "firstSeen": "2026-09-04"
   },
   {
-   "feed": "ashby/afterquery",
-   "id": "9f549938-e137-4b8c-8f29-6760ca938a7c",
-   "company": "AfterQuery",
-   "title": "Strategic Projects Lead - STEM",
-   "cat": "run",
-   "url": "https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c",
-   "posted": "2026-09-04",
-   "places": [
-    "San Francisco"
-   ],
-   "work": "On-site",
-   "employment": "Full-time",
-   "pay": "$150k–$225k a year",
-   "rate": {
-    "lo": 150000,
-    "hi": 225000,
-    "per": "year",
-    "cur": "$"
-   },
-   "payLow": 72.11538461538461,
-   "facts": [],
-   "firstSeen": "2026-09-04"
-  },
-  {
    "feed": "greenhouse/scaleai",
    "id": "4729820005",
    "company": "Scale AI",
@@ -5498,14 +5384,14 @@
    ],
    "work": "",
    "employment": "",
-   "pay": "$213k–$266k a year",
+   "pay": "$182k–$228k a year",
    "rate": {
-    "lo": 212800,
-    "hi": 266000,
+    "lo": 182400,
+    "hi": 228000,
     "per": "year",
     "cur": "$"
    },
-   "payLow": 102.3076923076923,
+   "payLow": 87.6923076923077,
    "facts": [],
    "firstSeen": "2026-08-21"
   },
@@ -5659,30 +5545,6 @@
    "title": "Strategic Projects Lead - Legal",
    "cat": "run",
    "url": "https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059",
-   "posted": "2026-08-12",
-   "places": [
-    "San Francisco"
-   ],
-   "work": "On-site",
-   "employment": "Full-time",
-   "pay": "$150k–$225k a year",
-   "rate": {
-    "lo": 150000,
-    "hi": 225000,
-    "per": "year",
-    "cur": "$"
-   },
-   "payLow": 72.11538461538461,
-   "facts": [],
-   "firstSeen": "2026-08-12"
-  },
-  {
-   "feed": "ashby/afterquery",
-   "id": "6ba4e31f-7df6-4109-992a-0c40fba806d8",
-   "company": "AfterQuery",
-   "title": "Strategic Projects Lead - AI Safety",
-   "cat": "run",
-   "url": "https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8",
    "posted": "2026-08-12",
    "places": [
     "San Francisco"
