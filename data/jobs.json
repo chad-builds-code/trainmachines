@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T10:57:24.678Z",
+ "checked": "2026-12-31T10:58:25.927Z",
  "jobs": [
   {
    "feed": "greenhouse/humansignal",
@@ -533,36 +533,6 @@
   },
   {
    "feed": "lever/rws",
-   "id": "a51371f8-d64b-488c-866f-06805815dc20",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Catalan",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/a51371f8-d64b-488c-866f-06805815dc20",
-   "posted": "2026-12-21",
-   "places": [
-    "Andorra la Vella",
-    "Escaldes-Engordany",
-    "Encamp",
-    "Sant Julià de Lòria",
-    "La Massana",
-    "Ordino",
-    "Canillo"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "feed": "lever/rws",
    "id": "ae8ab0ed-cffd-4475-879a-b5efc7506a96",
    "company": "RWS",
    "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -750,44 +720,6 @@
    "firstSeen": "2026-12-25"
   },
   {
-   "feed": "lever/rws",
-   "id": "3643eb1f-6d38-4f0e-9e1a-b063bcfbd82d",
-   "company": "RWS",
-   "title": "AI Language Evaluators - Tamil (India)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/3643eb1f-6d38-4f0e-9e1a-b063bcfbd82d",
-   "posted": "2026-12-17",
-   "places": [
-    "Chennai",
-    "Coimbatore",
-    "Madurai",
-    "Tiruchirappalli",
-    "Salem",
-    "Tirunelveli",
-    "Erode",
-    "Vellore",
-    "Thoothukudi",
-    "Tiruppur",
-    "Thanjavur",
-    "Nagercoil",
-    "Dindigul",
-    "Hosur",
-    "Puducherry"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-17"
-  },
-  {
    "feed": "greenhouse/toloka",
    "id": "5079390101",
    "company": "Toloka",
@@ -809,44 +741,6 @@
    },
    "payLow": 60,
    "facts": [],
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "a204dc3e-b7e6-4c44-958e-a372a4f9d78e",
-   "company": "RWS",
-   "title": "AI Language Evaluators - French (Canada)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/a204dc3e-b7e6-4c44-958e-a372a4f9d78e",
-   "posted": "2026-12-17",
-   "places": [
-    "Montreal",
-    "Quebec City",
-    "Laval",
-    "Gatineau",
-    "Longueuil",
-    "Sherbrooke",
-    "Ottawa",
-    "Moncton",
-    "Trois-Rivières",
-    "Saguenay",
-    "Lévis",
-    "Terrebonne",
-    "Saint-Jean-sur-Richelieu",
-    "Drummondville",
-    "Sudbury"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
    "firstSeen": "2026-12-17"
   },
   {
@@ -1182,82 +1076,6 @@
   },
   {
    "feed": "lever/rws",
-   "id": "2d8e7adc-bc50-4f56-8294-34b84cacd859",
-   "company": "RWS",
-   "title": "AI Language Evaluators - Malay (Indonesia)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/2d8e7adc-bc50-4f56-8294-34b84cacd859",
-   "posted": "2026-12-08",
-   "places": [
-    "Jakarta",
-    "Medan",
-    "Pekanbaru",
-    "Batam",
-    "Pontianak",
-    "Palembang",
-    "Jambi",
-    "Tanjungpinang",
-    "Pangkalpinang",
-    "Surabaya",
-    "Bandung",
-    "Banda Aceh",
-    "Bengkulu",
-    "Balikpapan",
-    "Samarinda"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "88d250dd-cc9d-4ff7-b147-ab6849b95d00",
-   "company": "RWS",
-   "title": "AI Language Evaluators - Arabic (Jordan)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/88d250dd-cc9d-4ff7-b147-ab6849b95d00",
-   "posted": "2026-12-08",
-   "places": [
-    "Amman",
-    "Irbid",
-    "Zarqa",
-    "Aqaba",
-    "Salt",
-    "Madaba",
-    "Jerash",
-    "Mafraq",
-    "Karak",
-    "Russeifa",
-    "Ajloun",
-    "Ramtha",
-    "Tafilah",
-    "Ma'an",
-    "Sahab"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "feed": "lever/rws",
    "id": "906ae20d-b146-477a-a8ed-1eb5b3d7ce55",
    "company": "RWS",
    "title": "AI Language Evaluators - Arabic (Saudi Arabia)",
@@ -1394,44 +1212,6 @@
     "El Jadida",
     "Beni Mellal",
     "Mohammedia"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "db0e277f-4878-4d68-9a47-7715d974d135",
-   "company": "RWS",
-   "title": "AI Language Evaluators - English (Singapore)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/db0e277f-4878-4d68-9a47-7715d974d135",
-   "posted": "2026-12-08",
-   "places": [
-    "Singapore",
-    "Raffles Place",
-    "Jurong East",
-    "Tampines",
-    "Woodlands",
-    "Punggol",
-    "Clementi",
-    "Queenstown, Central Region",
-    "Bedok",
-    "Hougang",
-    "Ang Mo Kio",
-    "Bishan",
-    "Orchard Road",
-    "Changi",
-    "Sengkang"
    ],
    "work": "Remote",
    "employment": "Temporary/Contract",
@@ -2552,44 +2332,6 @@
   },
   {
    "feed": "lever/rws",
-   "id": "50373eb2-a64d-4512-be3b-781e57621d32",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Swedish",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/50373eb2-a64d-4512-be3b-781e57621d32",
-   "posted": "2026-11-06",
-   "places": [
-    "Stockholm",
-    "Gothenburg",
-    "Malmö",
-    "Uppsala",
-    "Västerås",
-    "Örebro",
-    "Linköping",
-    "Helsingborg",
-    "Jönköping",
-    "Norrköping",
-    "Lund",
-    "Umeå",
-    "Gävle",
-    "Borås",
-    "Sundsvall"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "feed": "lever/rws",
    "id": "f2a05c66-b2fd-4d26-ab25-4f651bcdd7dc",
    "company": "RWS",
    "title": "AI Conversation Recording Contributor - Danish",
@@ -2963,44 +2705,6 @@
    "firstSeen": "2026-10-23"
   },
   {
-   "feed": "lever/rws",
-   "id": "5097e203-0402-4c70-88a5-abe5ff881a23",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Bosnian",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/5097e203-0402-4c70-88a5-abe5ff881a23",
-   "posted": "2026-10-23",
-   "places": [
-    "Sarajevo",
-    "Tuzla",
-    "Zenica",
-    "Mostar",
-    "Bihać",
-    "Brčko",
-    "Travnik",
-    "Banja Luka",
-    "Bijeljina",
-    "Gračanica",
-    "Prijedor",
-    "Trebinje",
-    "Visoko",
-    "Cazin",
-    "Doboj"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-23"
-  },
-  {
    "feed": "ashby/wayve",
    "id": "5d9fa04e-d8bf-41f6-a7e2-863fcf4be390",
    "company": "Wayve",
@@ -3025,196 +2729,6 @@
    "firstSeen": "2026-10-22"
   },
   {
-   "feed": "lever/rws",
-   "id": "0ab32a8b-fd9f-4104-8355-c022a9517481",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Kyrgyz",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/0ab32a8b-fd9f-4104-8355-c022a9517481",
-   "posted": "2026-10-21",
-   "places": [
-    "Tashkent",
-    "Andijan",
-    "Namangan",
-    "Fergana",
-    "Margilan",
-    "Kokand",
-    "Rishton",
-    "Quvasoy",
-    "Asaka",
-    "Shahrixon",
-    "Chust",
-    "Pop",
-    "Kuvasay",
-    "Beshariq",
-    "Karakol"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "11b51b26-1b77-4186-8d00-a79842c4b75a",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Slovenian (Slovenia)",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/11b51b26-1b77-4186-8d00-a79842c4b75a",
-   "posted": "2026-10-21",
-   "places": [
-    "Ljubljana",
-    "Maribor",
-    "Celje",
-    "Kranj",
-    "Koper",
-    "Novo Mesto",
-    "Velenje",
-    "Ptuj",
-    "Murska Sobota",
-    "Slovenj Gradec",
-    "Nova Gorica",
-    "Jesenice",
-    "Trbovlje",
-    "Kamnik",
-    "Domžale"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "2830ff5e-78f0-4d46-85f3-a1233db1ef6c",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Catalan",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/2830ff5e-78f0-4d46-85f3-a1233db1ef6c",
-   "posted": "2026-10-21",
-   "places": [
-    "Barcelona",
-    "Sabadell",
-    "Terrassa",
-    "Tarragona",
-    "Girona",
-    "Lleida",
-    "Mataró",
-    "Reus",
-    "Manresa",
-    "Vic",
-    "Granollers",
-    "Vilanova i la Geltrú",
-    "Igualada",
-    "Figueres",
-    "Tortosa"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "3a5ae13f-6e6c-4de9-860a-d1333f7ba749",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Maltese",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/3a5ae13f-6e6c-4de9-860a-d1333f7ba749",
-   "posted": "2026-10-21",
-   "places": [
-    "Valletta",
-    "Birkirkara",
-    "Mosta",
-    "Qormi",
-    "Sliema",
-    "St. Paul's Bay",
-    "Żabbar",
-    "San Ġwann",
-    "Naxxar",
-    "Żejtun",
-    "Fgura",
-    "Rabat, Rabat",
-    "Marsaskala",
-    "Msida",
-    "Gżira"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "4a9bbd9d-39ed-47ba-a4c1-6aaccbd87cfa",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Norwegian Nynorsk",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/4a9bbd9d-39ed-47ba-a4c1-6aaccbd87cfa",
-   "posted": "2026-10-21",
-   "places": [
-    "Bergen",
-    "Stavanger",
-    "Ålesund",
-    "Voss",
-    "Førde",
-    "Stryn",
-    "Nordfjordeid",
-    "Ørsta",
-    "Volda",
-    "Molde",
-    "Kristiansund",
-    "Leikanger",
-    "Sandane",
-    "Florø",
-    "Sogndal"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
    "feed": "smartrecruiters/digitaldividedata",
    "id": "744000156853459",
    "company": "Digital Divide Data",
@@ -3227,44 +2741,6 @@
    ],
    "work": "Remote",
    "employment": "Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "9265f434-013d-4a7c-bf13-6cd2a5722820",
-   "company": "RWS",
-   "title": "AI Conversation Recording Contributor - Icelandic",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/9265f434-013d-4a7c-bf13-6cd2a5722820",
-   "posted": "2026-10-21",
-   "places": [
-    "Reykjavik",
-    "Kópavogur",
-    "Hafnarfjörður",
-    "Akureyri",
-    "Reykjanesbær",
-    "Garðabær",
-    "Mosfellsbær",
-    "Selfoss",
-    "Akranes",
-    "Egilsstaðir",
-    "Ísafjörður",
-    "Hveragerði",
-    "Borgarnes",
-    "Vestmannaeyjar",
-    "Höfn"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
    "pay": "",
    "rate": null,
    "payLow": 0,
@@ -3394,54 +2870,6 @@
     ]
    ],
    "firstSeen": "2026-10-09"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "1e321ef1-f58c-47bc-827d-dd392cf2671b",
-   "company": "RWS",
-   "title": "AI Linguistic Evaluator - Telugu",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/1e321ef1-f58c-47bc-827d-dd392cf2671b",
-   "posted": "2026-10-06",
-   "places": [
-    "Dallas, Texas"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-06"
-  },
-  {
-   "feed": "lever/rws",
-   "id": "e44ef093-5ec5-4029-a7b6-9af63c109a26",
-   "company": "RWS",
-   "title": "AI Linguistic Evaluator - Marathi",
-   "cat": "teach",
-   "url": "https://jobs.lever.co/rws/e44ef093-5ec5-4029-a7b6-9af63c109a26",
-   "posted": "2026-10-06",
-   "places": [
-    "Toronto"
-   ],
-   "work": "Remote",
-   "employment": "Temporary/Contract",
-   "pay": "",
-   "rate": null,
-   "payLow": 0,
-   "facts": [
-    [
-     "contract",
-     "Contract or freelance"
-    ]
-   ],
-   "firstSeen": "2026-10-06"
   },
   {
    "feed": "ashby/handshake",
