@@ -1,6 +1,35 @@
 {
- "checked": "2026-12-31T10:58:25.927Z",
+ "checked": "2027-01-01T10:57:48.656Z",
  "jobs": [
+  {
+   "feed": "ashby/rhoda-ai",
+   "id": "461bf234-41d3-4d0c-b264-3651a1081fac",
+   "company": "Rhoda AI",
+   "title": "Forward Deployed Data Collection Specialist",
+   "cat": "collect",
+   "url": "https://jobs.ashbyhq.com/rhoda-ai/461bf234-41d3-4d0c-b264-3651a1081fac",
+   "posted": "2027-01-01",
+   "places": [
+    "Sunnyvale, CA"
+   ],
+   "work": "On-site",
+   "employment": "Full-time",
+   "pay": "$130k–$170k a year",
+   "rate": {
+    "lo": 130000,
+    "hi": 170000,
+    "per": "year",
+    "cur": "$"
+   },
+   "payLow": 62.5,
+   "facts": [
+    [
+     "physical",
+     "Lifting up to 50 lb"
+    ]
+   ],
+   "firstSeen": "2027-01-01"
+  },
   {
    "feed": "greenhouse/humansignal",
    "id": "6306950004",
